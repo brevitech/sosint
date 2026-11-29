@@ -1,12 +1,12 @@
 {
   "us": {
-    "positive": 50,
-    "negative": 44,
+    "positive": 49,
+    "negative": 45,
     "neutral": 6,
     "wordCloud": [
       {
         "word": "trump",
-        "count": 27,
+        "count": 32,
         "sentiment": "neutral"
       },
       {
@@ -16,7 +16,7 @@
       },
       {
         "word": "thanksgiving",
-        "count": 12,
+        "count": 11,
         "sentiment": "neutral"
       },
       {
@@ -25,13 +25,8 @@
         "sentiment": "neutral"
       },
       {
-        "word": "zelensky",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
         "word": "musk",
-        "count": 8,
+        "count": 9,
         "sentiment": "neutral"
       },
       {
@@ -40,27 +35,7 @@
         "sentiment": "neutral"
       },
       {
-        "word": "strange",
-        "count": 6,
-        "sentiment": "negative"
-      },
-      {
-        "word": "trump-putin",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "friendship",
-        "count": 6,
-        "sentiment": "positive"
-      },
-      {
-        "word": "bbc",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "interview",
+        "word": "election",
         "count": 6,
         "sentiment": "neutral"
       },
@@ -75,14 +50,14 @@
         "sentiment": "neutral"
       },
       {
-        "word": "putin",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
         "word": "restore",
         "count": 5,
         "sentiment": "positive"
+      },
+      {
+        "word": "leadership",
+        "count": 5,
+        "sentiment": "neutral"
       },
       {
         "word": "thousands",
@@ -100,7 +75,7 @@
         "sentiment": "neutral"
       },
       {
-        "word": "election",
+        "word": "zelenskyy",
         "count": 5,
         "sentiment": "neutral"
       },
@@ -110,7 +85,22 @@
         "sentiment": "neutral"
       },
       {
+        "word": "pressure",
+        "count": 5,
+        "sentiment": "negative"
+      },
+      {
+        "word": "leader",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
         "word": "storm",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "flooded",
         "count": 4,
         "sentiment": "neutral"
       },
@@ -121,6 +111,11 @@
       },
       {
         "word": "space",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "netanyahu",
         "count": 4,
         "sentiment": "neutral"
       },
@@ -153,178 +148,183 @@
         "word": "return",
         "count": 4,
         "sentiment": "neutral"
+      },
+      {
+        "word": "brooks",
+        "count": 4,
+        "sentiment": "neutral"
       }
     ],
     "totalPersonalities": 384,
-    "generatedAt": "2026-11-28T23:15:14.970094+00:00",
-    "nextRefresh": "2026-11-28T23:15:14.970094+00:00",
-    "articlesAnalyzed": 316,
-    "matchedMentions": 119,
-    "uniquePersonalities": 37,
+    "generatedAt": "2026-11-29T05:11:40.672365+00:00",
+    "nextRefresh": "2026-11-29T05:11:40.672365+00:00",
+    "articlesAnalyzed": 320,
+    "matchedMentions": 120,
+    "uniquePersonalities": 38,
     "dataSource": "live-rss"
   },
   "india": {
-    "positive": 55,
-    "negative": 28,
+    "positive": 58,
+    "negative": 25,
     "neutral": 17,
     "wordCloud": [
       {
         "word": "delimitation",
-        "count": 34,
+        "count": 36,
         "sentiment": "neutral"
       },
       {
-        "word": "rahul",
+        "word": "bill",
+        "count": 23,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "stalin",
+        "count": 19,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "pawar",
+        "count": 18,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "kharge",
         "count": 16,
         "sentiment": "neutral"
       },
       {
         "word": "india",
-        "count": 14,
+        "count": 15,
         "sentiment": "neutral"
       },
       {
-        "word": "bjp",
-        "count": 13,
+        "word": "ahead",
+        "count": 12,
         "sentiment": "neutral"
       },
       {
-        "word": "congress",
+        "word": "rahul",
+        "count": 11,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "session",
         "count": 10,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "bill",
-        "count": 10,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "gandhi",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "stalin",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "pawar",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "dmk",
-        "count": 7,
         "sentiment": "neutral"
       },
       {
         "word": "modi",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "seeks",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "green",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "bloc",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "board",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "denmark",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "government",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "vote",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "sena",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "against",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "gukesh",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "sindarov",
-        "count": 5,
+        "count": 10,
         "sentiment": "neutral"
       },
       {
         "word": "test",
+        "count": 9,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "sharad",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "parliament",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "bjp",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "bloc",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "updates",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "gandhi",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "mps",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "against",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "mallikarjun",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "quota",
+        "word": "zealand",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "women",
+        "word": "dmk",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "got",
+        "word": "ncp",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "seek",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "inside",
+        "word": "rethink",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "story",
+        "word": "democracy",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "deeper",
+        "word": "shiv",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "defence",
+        "word": "sena",
         "count": 4,
-        "sentiment": "positive"
+        "sentiment": "neutral"
+      },
+      {
+        "word": "divide",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "cong",
+        "count": 4,
+        "sentiment": "neutral"
       }
     ],
     "totalPersonalities": 295,
-    "generatedAt": "2026-11-28T23:15:22.260458+00:00",
-    "nextRefresh": "2026-11-28T23:15:22.260458+00:00",
-    "articlesAnalyzed": 365,
-    "matchedMentions": 93,
-    "uniquePersonalities": 41,
+    "generatedAt": "2026-11-29T05:12:03.549219+00:00",
+    "nextRefresh": "2026-11-29T05:12:03.549219+00:00",
+    "articlesAnalyzed": 382,
+    "matchedMentions": 96,
+    "uniquePersonalities": 39,
     "dataSource": "live-rss"
   }
 }
