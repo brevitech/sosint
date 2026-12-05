@@ -1,225 +1,200 @@
 {
   "us": {
-    "positive": 42,
-    "negative": 55,
+    "positive": 44,
+    "negative": 53,
     "neutral": 3,
     "wordCloud": [
       {
         "word": "trump",
-        "count": 57,
+        "count": 72,
         "sentiment": "neutral"
       },
       {
         "word": "huang",
-        "count": 48,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "judge",
-        "count": 33,
+        "count": 57,
         "sentiment": "neutral"
       },
       {
         "word": "nvidia",
-        "count": 27,
+        "count": 25,
         "sentiment": "neutral"
       },
       {
         "word": "senate",
-        "count": 22,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "kennedy",
         "count": 21,
         "sentiment": "neutral"
       },
       {
-        "word": "center",
-        "count": 21,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "federal",
-        "count": 20,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "ceo",
-        "count": 19,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "close",
-        "count": 18,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "renovation",
+        "word": "judge",
         "count": 15,
         "sentiment": "neutral"
       },
       {
-        "word": "bolton",
-        "count": 12,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "project",
-        "count": 12,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "defends",
-        "count": 11,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "jensen",
-        "count": 11,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "hearing",
-        "count": 11,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "order",
-        "count": 11,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "congress",
-        "count": 10,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "john",
-        "count": 10,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "second",
-        "count": 10,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "months",
-        "count": 10,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "prison",
-        "count": 10,
-        "sentiment": "negative"
-      },
-      {
-        "word": "issues",
-        "count": 10,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "allowing",
-        "count": 10,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "two-year",
-        "count": 10,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "politics",
-        "count": 10,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "classified",
-        "count": 9,
+        "word": "testimony",
+        "count": 15,
         "sentiment": "neutral"
       },
       {
         "word": "buffett",
-        "count": 9,
+        "count": 14,
         "sentiment": "neutral"
       },
       {
-        "word": "mishandling",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "blocks",
-        "count": 8,
-        "sentiment": "negative"
-      }
-    ],
-    "totalPersonalities": 384,
-    "generatedAt": "2026-12-04T19:33:46.505313+00:00",
-    "nextRefresh": "2026-12-04T19:33:46.505313+00:00",
-    "articlesAnalyzed": 338,
-    "matchedMentions": 203,
-    "uniquePersonalities": 41,
-    "dataSource": "live-rss"
-  },
-  "india": {
-    "positive": 45,
-    "negative": 31,
-    "neutral": 24,
-    "wordCloud": [
-      {
-        "word": "delimitation",
-        "count": 19,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "rahul",
-        "count": 16,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "india",
-        "count": 15,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "modi",
-        "count": 15,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "banerjee",
+        "word": "john",
         "count": 12,
         "sentiment": "neutral"
       },
       {
-        "word": "gandhi",
-        "count": 11,
+        "word": "jensen",
+        "count": 12,
         "sentiment": "neutral"
       },
       {
-        "word": "amid",
+        "word": "ceo",
+        "count": 12,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "kennedy",
+        "count": 10,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "center",
+        "count": 10,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "hearing",
+        "count": 10,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "execution",
         "count": 9,
         "sentiment": "neutral"
       },
       {
-        "word": "bloc",
+        "word": "hood",
         "count": 9,
         "sentiment": "neutral"
       },
       {
-        "word": "singh",
+        "word": "bolton",
         "count": 9,
         "sentiment": "neutral"
       },
       {
-        "word": "mamata",
+        "word": "congress",
+        "count": 9,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "house",
+        "count": 9,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "federal",
         "count": 8,
         "sentiment": "neutral"
       },
       {
-        "word": "visit",
+        "word": "fort",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "second",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "court",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "close",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "grilling",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "china",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "supreme",
+        "count": 6,
+        "sentiment": "positive"
+      },
+      {
+        "word": "shooter",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "sentenced",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "months",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "defends",
+        "count": 6,
+        "sentiment": "neutral"
+      }
+    ],
+    "totalPersonalities": 384,
+    "generatedAt": "2026-12-05T02:12:10.624409+00:00",
+    "nextRefresh": "2026-12-05T02:12:10.624409+00:00",
+    "articlesAnalyzed": 343,
+    "matchedMentions": 214,
+    "uniquePersonalities": 45,
+    "dataSource": "live-rss"
+  },
+  "india": {
+    "positive": 49,
+    "negative": 29,
+    "neutral": 22,
+    "wordCloud": [
+      {
+        "word": "delimitation",
+        "count": 12,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "modi",
+        "count": 12,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "india",
+        "count": 11,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "banerjee",
+        "count": 10,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "bill",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "against",
         "count": 8,
         "sentiment": "neutral"
       },
@@ -229,17 +204,42 @@
         "sentiment": "neutral"
       },
       {
-        "word": "vote",
+        "word": "parliament",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "rahul",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "amid",
         "count": 7,
         "sentiment": "neutral"
       },
       {
-        "word": "against",
+        "word": "winter",
         "count": 7,
         "sentiment": "neutral"
       },
       {
-        "word": "voters",
+        "word": "session",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "minister",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "mamata",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "bloc",
         "count": 6,
         "sentiment": "neutral"
       },
@@ -249,82 +249,82 @@
         "sentiment": "neutral"
       },
       {
-        "word": "sindarov",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "dmk",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
         "word": "tmc",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "minister",
+        "word": "singh",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "women",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "apology",
-        "count": 5,
-        "sentiment": "positive"
-      },
-      {
-        "word": "bengal",
+        "word": "vote",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "row",
+        "word": "shah",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "canada",
+        "word": "chess",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "khan",
+        "word": "dmk",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "parliament",
+        "word": "gandhi",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "session",
+        "word": "target",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "ncp",
-        "count": 5,
+        "word": "rajya",
+        "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "mps",
-        "count": 5,
+        "word": "sabha",
+        "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "remark",
-        "count": 5,
+        "word": "setback",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "ticket",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "rethink",
+        "count": 4,
         "sentiment": "neutral"
       }
     ],
     "totalPersonalities": 295,
-    "generatedAt": "2026-12-04T19:33:53.503506+00:00",
-    "nextRefresh": "2026-12-04T19:33:53.503506+00:00",
-    "articlesAnalyzed": 368,
-    "matchedMentions": 100,
-    "uniquePersonalities": 31,
+    "generatedAt": "2026-12-05T02:12:17.245713+00:00",
+    "nextRefresh": "2026-12-05T02:12:17.245713+00:00",
+    "articlesAnalyzed": 383,
+    "matchedMentions": 96,
+    "uniquePersonalities": 40,
     "dataSource": "live-rss"
   }
 }
