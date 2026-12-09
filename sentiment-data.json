@@ -1,285 +1,315 @@
 {
   "us": {
-    "positive": 41,
-    "negative": 48,
-    "neutral": 11,
+    "positive": 52,
+    "negative": 36,
+    "neutral": 12,
     "wordCloud": [
       {
         "word": "trump",
-        "count": 42,
+        "count": 43,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "rubio",
+        "count": 28,
         "sentiment": "neutral"
       },
       {
         "word": "senate",
-        "count": 37,
+        "count": 24,
         "sentiment": "neutral"
       },
       {
         "word": "house",
-        "count": 27,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "white",
-        "count": 21,
+        "count": 19,
         "sentiment": "neutral"
       },
       {
         "word": "ocasio-cortez",
-        "count": 17,
+        "count": 13,
         "sentiment": "neutral"
       },
       {
-        "word": "nuclear",
+        "word": "interest",
+        "count": 12,
+        "sentiment": "positive"
+      },
+      {
+        "word": "calls",
         "count": 12,
         "sentiment": "neutral"
       },
       {
-        "word": "block",
+        "word": "ukraine",
         "count": 11,
-        "sentiment": "negative"
+        "sentiment": "neutral"
       },
       {
-        "word": "huang",
+        "word": "zelensky",
+        "count": 11,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "bill",
         "count": 10,
         "sentiment": "neutral"
       },
       {
-        "word": "threat",
-        "count": 9,
-        "sentiment": "negative"
-      },
-      {
         "word": "shutdown",
-        "count": 9,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "ukraine",
-        "count": 9,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "alexandria",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "power",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "pelosi",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "farewell",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "fails",
-        "count": 8,
-        "sentiment": "negative"
-      },
-      {
-        "word": "deal",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "saudi",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "arabia",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "bid",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "hegseth",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "aid",
-        "count": 6,
+        "count": 10,
         "sentiment": "neutral"
       },
       {
         "word": "nvidia",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "motion",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "sharing",
-        "count": 6,
-        "sentiment": "positive"
-      },
-      {
-        "word": "technology",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "democrats",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "security",
-        "count": 6,
-        "sentiment": "positive"
-      },
-      {
-        "word": "senators",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "gives",
-        "count": 6,
-        "sentiment": "neutral"
-      }
-    ],
-    "totalPersonalities": 384,
-    "generatedAt": "2026-12-09T06:20:37.000722+00:00",
-    "nextRefresh": "2026-12-09T06:20:37.000722+00:00",
-    "articlesAnalyzed": 328,
-    "matchedMentions": 165,
-    "uniquePersonalities": 46,
-    "dataSource": "live-rss"
-  },
-  "india": {
-    "positive": 37,
-    "negative": 34,
-    "neutral": 29,
-    "wordCloud": [
-      {
-        "word": "modi",
         "count": 10,
         "sentiment": "neutral"
       },
       {
-        "word": "gandhi",
+        "word": "ungrateful",
+        "count": 9,
+        "sentiment": "negative"
+      },
+      {
+        "word": "bid",
         "count": 9,
         "sentiment": "neutral"
       },
       {
-        "word": "shah",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "visit",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "bjp",
+        "word": "huang",
         "count": 7,
         "sentiment": "neutral"
       },
       {
-        "word": "man",
+        "word": "rates",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "remarks",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "questioning",
+        "count": 6,
+        "sentiment": "negative"
+      },
+      {
+        "word": "support",
+        "count": 6,
+        "sentiment": "positive"
+      },
+      {
+        "word": "proposal",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "white",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "fed",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "against",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "federal",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "story",
+        "word": "reserve",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "writer",
+        "word": "raises",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "kapoor",
+        "word": "rate",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "home",
+        "word": "deal",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "steals",
+        "word": "block",
         "count": 5,
         "sentiment": "negative"
       },
       {
-        "word": "clothes",
+        "word": "security",
+        "count": 5,
+        "sentiment": "positive"
+      }
+    ],
+    "totalPersonalities": 384,
+    "generatedAt": "2026-12-09T21:58:05.571876+00:00",
+    "nextRefresh": "2026-12-09T21:58:05.571876+00:00",
+    "articlesAnalyzed": 335,
+    "matchedMentions": 176,
+    "uniquePersonalities": 47,
+    "dataSource": "live-rss"
+  },
+  "india": {
+    "positive": 48,
+    "negative": 33,
+    "neutral": 19,
+    "wordCloud": [
+      {
+        "word": "bjp",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "worth",
+        "word": "ncp",
         "count": 5,
-        "sentiment": "positive"
+        "sentiment": "neutral"
       },
       {
         "word": "rahul",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "india",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "chennai",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "poses",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "enter",
+        "word": "sule",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "trade",
+        "word": "gadkari",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "row",
+        "word": "govt",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "target",
+        "word": "search",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "ayodhya",
+        "word": "shah",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "dmk",
         "count": 3,
         "sentiment": "neutral"
       },
       {
-        "word": "ram",
+        "word": "calls",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "delay",
+        "count": 3,
+        "sentiment": "negative"
+      },
+      {
+        "word": "deputy",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "pavan",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "kapoor",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "foreign",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "secretary",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "visit",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "poll",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "draws",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "captain",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "pitch",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "nepal",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "sen",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "stuns",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "vitidsarn",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "straight-game",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "bwf",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "finals",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "modi",
         "count": 3,
         "sentiment": "neutral"
       },
@@ -287,44 +317,14 @@
         "word": "temple",
         "count": 3,
         "sentiment": "neutral"
-      },
-      {
-        "word": "sonia",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "deal",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "tamil",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "nadu",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "kalyan",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "banerjee",
-        "count": 3,
-        "sentiment": "neutral"
       }
     ],
     "totalPersonalities": 295,
-    "generatedAt": "2026-12-09T06:20:43.998255+00:00",
-    "nextRefresh": "2026-12-09T06:20:43.998255+00:00",
-    "articlesAnalyzed": 419,
-    "matchedMentions": 67,
-    "uniquePersonalities": 35,
+    "generatedAt": "2026-12-09T21:58:15.083251+00:00",
+    "nextRefresh": "2026-12-09T21:58:15.083251+00:00",
+    "articlesAnalyzed": 408,
+    "matchedMentions": 64,
+    "uniquePersonalities": 37,
     "dataSource": "live-rss"
   }
 }
