@@ -1,57 +1,37 @@
 {
   "us": {
-    "positive": 42,
-    "negative": 43,
-    "neutral": 15,
+    "positive": 47,
+    "negative": 42,
+    "neutral": 11,
     "wordCloud": [
       {
         "word": "trump",
-        "count": 60,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "summit",
-        "count": 21,
+        "count": 48,
         "sentiment": "neutral"
       },
       {
         "word": "vance",
-        "count": 18,
+        "count": 19,
         "sentiment": "neutral"
       },
       {
         "word": "judge",
-        "count": 13,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "israel",
-        "count": 13,
+        "count": 11,
         "sentiment": "neutral"
       },
       {
         "word": "golf",
-        "count": 12,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "course",
-        "count": 12,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "president",
         "count": 10,
         "sentiment": "neutral"
       },
       {
-        "word": "blocks",
-        "count": 9,
-        "sentiment": "negative"
+        "word": "course",
+        "count": 10,
+        "sentiment": "neutral"
       },
       {
-        "word": "netanyahu",
-        "count": 9,
+        "word": "summit",
+        "count": 10,
         "sentiment": "neutral"
       },
       {
@@ -60,92 +40,72 @@
         "sentiment": "neutral"
       },
       {
-        "word": "host",
-        "count": 9,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "miami",
-        "count": 9,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "globalism",
-        "count": 9,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "latest",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "government",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
         "word": "eisenkot",
         "count": 8,
         "sentiment": "neutral"
       },
       {
-        "word": "video",
+        "word": "netanyahu",
         "count": 8,
         "sentiment": "neutral"
       },
       {
-        "word": "join",
-        "count": 8,
-        "sentiment": "positive"
-      },
-      {
-        "word": "deal",
+        "word": "amid",
         "count": 8,
         "sentiment": "neutral"
       },
       {
-        "word": "ceos",
+        "word": "blocks",
+        "count": 7,
+        "sentiment": "negative"
+      },
+      {
+        "word": "president",
         "count": 7,
         "sentiment": "neutral"
       },
       {
-        "word": "redo",
+        "word": "israel",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "israeli",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "dies",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "minister",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "rubio",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "latest",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "revamp",
+        "word": "host",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "huang",
+        "word": "india",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "bill",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "shutdown",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "link",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "kremlin",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "prepares",
+        "word": "leaders",
         "count": 6,
         "sentiment": "neutral"
       },
@@ -153,177 +113,217 @@
         "word": "era",
         "count": 6,
         "sentiment": "neutral"
-      }
-    ],
-    "totalPersonalities": 384,
-    "generatedAt": "2026-12-13T18:45:33.215493+00:00",
-    "nextRefresh": "2026-12-13T18:45:33.215493+00:00",
-    "articlesAnalyzed": 329,
-    "matchedMentions": 166,
-    "uniquePersonalities": 49,
-    "dataSource": "live-rss"
-  },
-  "india": {
-    "positive": 46,
-    "negative": 25,
-    "neutral": 29,
-    "wordCloud": [
+      },
       {
-        "word": "india",
-        "count": 24,
+        "word": "globalism",
+        "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "kohli",
+        "word": "east",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "potomac",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "york",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "video",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "next",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "former",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "prime",
+        "count": 5,
+        "sentiment": "neutral"
+      }
+    ],
+    "totalPersonalities": 384,
+    "generatedAt": "2026-12-14T08:26:56.752648+00:00",
+    "nextRefresh": "2026-12-14T08:26:56.752648+00:00",
+    "articlesAnalyzed": 335,
+    "matchedMentions": 161,
+    "uniquePersonalities": 50,
+    "dataSource": "live-rss"
+  },
+  "india": {
+    "positive": 49,
+    "negative": 22,
+    "neutral": 29,
+    "wordCloud": [
+      {
+        "word": "modi",
         "count": 21,
         "sentiment": "neutral"
       },
       {
-        "word": "kumar",
-        "count": 18,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "rahul",
-        "count": 18,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "modi",
-        "count": 18,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "record",
-        "count": 16,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "sri",
-        "count": 15,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "lanka",
-        "count": 15,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "stalin",
+        "word": "india",
         "count": 14,
         "sentiment": "neutral"
       },
       {
-        "word": "gandhi",
-        "count": 13,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "odi",
-        "count": 13,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "sanjay",
-        "count": 12,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "jha",
-        "count": 12,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "chief",
-        "count": 12,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "virat",
-        "count": 12,
-        "sentiment": "neutral"
-      },
-      {
         "word": "trump",
-        "count": 10,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "sharma",
-        "count": 10,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "ton",
         "count": 9,
         "sentiment": "neutral"
       },
       {
-        "word": "claim",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "broken",
-        "count": 8,
-        "sentiment": "negative"
-      },
-      {
-        "word": "congress",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "land",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "adhikari",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "tons",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "rohit",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "visit",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "banerjee",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "against",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "delimitation",
-        "count": 7,
+        "word": "trade",
+        "count": 9,
         "sentiment": "neutral"
       },
       {
         "word": "deal",
+        "count": 9,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "banerjee",
+        "count": 9,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "hazare",
+        "count": 9,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "trophy",
+        "count": 9,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "opinion",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "miami",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "meeting",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "abhishek",
         "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "mumbai",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "court",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "congress",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "odi",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "high",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "google",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "khan",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "hits",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "vijay",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "captain",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "target",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "meets",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "sri",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "lanka",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "visit",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "security",
+        "count": 4,
+        "sentiment": "positive"
+      },
+      {
+        "word": "close",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "ahead",
+        "count": 4,
         "sentiment": "neutral"
       }
     ],
     "totalPersonalities": 295,
-    "generatedAt": "2026-12-13T18:45:44.126359+00:00",
-    "nextRefresh": "2026-12-13T18:45:44.126359+00:00",
-    "articlesAnalyzed": 406,
-    "matchedMentions": 156,
+    "generatedAt": "2026-12-14T08:27:04.654252+00:00",
+    "nextRefresh": "2026-12-14T08:27:04.654252+00:00",
+    "articlesAnalyzed": 469,
+    "matchedMentions": 97,
     "uniquePersonalities": 41,
     "dataSource": "live-rss"
   }
