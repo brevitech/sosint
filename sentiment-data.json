@@ -1,102 +1,62 @@
 {
   "us": {
-    "positive": 33,
-    "negative": 54,
+    "positive": 39,
+    "negative": 48,
     "neutral": 13,
     "wordCloud": [
       {
         "word": "trump",
-        "count": 61,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "judge",
-        "count": 17,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "summit",
-        "count": 14,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "leak",
-        "count": 14,
-        "sentiment": "negative"
-      },
-      {
-        "word": "comey",
-        "count": 14,
+        "count": 67,
         "sentiment": "neutral"
       },
       {
         "word": "putin",
-        "count": 13,
+        "count": 19,
         "sentiment": "neutral"
       },
       {
-        "word": "case",
+        "word": "summit",
         "count": 12,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "against",
-        "count": 12,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "james",
-        "count": 11,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "trade",
-        "count": 10,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "israel",
-        "count": 9,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "classified",
-        "count": 9,
         "sentiment": "neutral"
       },
       {
         "word": "ukraine",
-        "count": 8,
+        "count": 12,
         "sentiment": "neutral"
       },
       {
-        "word": "india",
-        "count": 8,
+        "word": "war",
+        "count": 12,
+        "sentiment": "negative"
+      },
+      {
+        "word": "russia",
+        "count": 10,
         "sentiment": "neutral"
       },
       {
-        "word": "buffett",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "millions",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "longtime",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "employees",
+        "word": "against",
         "count": 8,
         "sentiment": "neutral"
       },
       {
         "word": "deal",
         "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "address",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "end",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "zelenskyy",
+        "count": 7,
         "sentiment": "neutral"
       },
       {
@@ -105,161 +65,141 @@
         "sentiment": "neutral"
       },
       {
-        "word": "leaders",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "court",
+        "word": "video",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "leaves",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "florida",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "hearing",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "billionaire",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "warren",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "mar-a-lago",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "dismisses",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "charges",
+        "word": "leak",
         "count": 6,
         "sentiment": "negative"
-      }
-    ],
-    "totalPersonalities": 384,
-    "generatedAt": "2026-12-15T06:00:22.653588+00:00",
-    "nextRefresh": "2026-12-15T06:00:22.653588+00:00",
-    "articlesAnalyzed": 333,
-    "matchedMentions": 174,
-    "uniquePersonalities": 49,
-    "dataSource": "live-rss"
-  },
-  "india": {
-    "positive": 64,
-    "negative": 15,
-    "neutral": 21,
-    "wordCloud": [
-      {
-        "word": "trade",
-        "count": 37,
-        "sentiment": "neutral"
       },
       {
-        "word": "modi",
-        "count": 32,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "deal",
-        "count": 28,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "india",
-        "count": 23,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "goyal",
-        "count": 19,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "india-us",
-        "count": 16,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "trump",
-        "count": 14,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "summit",
-        "count": 9,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "billion",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "court",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "pact",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "global",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "interim",
+        "word": "comey",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "sign",
+        "word": "wants",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "rahul",
+        "word": "federal",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "jaishankar",
+        "word": "chief",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "target",
+        "word": "zelensky",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "indian",
+        "word": "bill",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "case",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "agreement",
+        "word": "anthropic",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "lawsuit",
+        "count": 5,
+        "sentiment": "negative"
+      },
+      {
+        "word": "leaders",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "israel",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "huang",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "china",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "court",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "jury",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "america",
+        "count": 5,
+        "sentiment": "neutral"
+      }
+    ],
+    "totalPersonalities": 384,
+    "generatedAt": "2026-12-16T02:45:31.424437+00:00",
+    "nextRefresh": "2026-12-16T02:45:31.424437+00:00",
+    "articlesAnalyzed": 327,
+    "matchedMentions": 174,
+    "uniquePersonalities": 54,
+    "dataSource": "live-rss"
+  },
+  "india": {
+    "positive": 50,
+    "negative": 24,
+    "neutral": 26,
+    "wordCloud": [
+      {
+        "word": "modi",
+        "count": 28,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "summit",
+        "count": 11,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "india",
+        "count": 10,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "global",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "south",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "crore",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "energy",
         "count": 5,
         "sentiment": "positive"
       },
@@ -269,62 +209,122 @@
         "sentiment": "neutral"
       },
       {
-        "word": "data",
+        "word": "trade",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "gives",
+        "word": "ekta",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "kapoor",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "calls",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "khan",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "heads",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "canada",
+        "word": "deals",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "future",
+        "word": "brussels",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "goods",
+        "word": "visit",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "buying",
+        "word": "minister",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "mahesh",
+        "word": "west",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "babu",
+        "word": "bengal",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "rajamouli",
+        "word": "delhi",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "varanasi",
+        "word": "shah",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "trailer",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "johar",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "rukh",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "film",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "beyond",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "blockbuster",
+        "count": 4,
+        "sentiment": "positive"
+      },
+      {
+        "word": "rgv",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "answer",
         "count": 4,
         "sentiment": "neutral"
       }
     ],
     "totalPersonalities": 295,
-    "generatedAt": "2026-12-15T06:00:36.067657+00:00",
-    "nextRefresh": "2026-12-15T06:00:36.067657+00:00",
-    "articlesAnalyzed": 420,
-    "matchedMentions": 115,
-    "uniquePersonalities": 37,
+    "generatedAt": "2026-12-16T02:45:54.453354+00:00",
+    "nextRefresh": "2026-12-16T02:45:54.453354+00:00",
+    "articlesAnalyzed": 470,
+    "matchedMentions": 84,
+    "uniquePersonalities": 44,
     "dataSource": "live-rss"
   }
 }
