@@ -1,13 +1,22 @@
 {
-  "generatedAt": "2026-12-16T22:00:05.038983+00:00",
+  "generatedAt": "2026-12-17T02:09:58.107507+00:00",
   "dataSource": "live-osint",
   "incidents": [
     {
       "title": "Yashar dismisses ex-ministers’ ‘lies’ after they claim Eisenkot blocked Iran strike - The Times of Israel",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbGdTbHhTVFQ5SHpEd1h0RU9lckhXRkZDTEd5SWxZM3FvVFVuOHFQdVBaeTR4LWlkY2N3OV9FdXdUUThOb3Zha19zNDM5aXAzaXVzb1VWbXRfTUpOZ3NGNkhqSTVCaUVEOF9fdmFEN1Q4RFVEc1Z0X09Ic0RwSFdYS3ZvYlo3RTZEd3ZZYTctM0xOQUZmUHhTTXNwVG05ank2NTluc19KVlZBRnEtSEHSAbMBQVVfeXFMT3doUHRpLUswZlZja2VNZ1M5cG05WjdFQks5Qk42SWlIMHlWM3V4OG9UUXN4am9GM29ITzFTaTNJdERfczUtaXBCSDAtbG80WTNxYldkSkU0c2FqVlFoSUxKbWM2RUFkNkMtZEJJRjFJZnR1YWdYWUpGRldkR1MyMS1CUkxOcjZiazFrZU5CQmUwWUdIYXJXN0JfNS12OUl1cG5COHJRY25xWFBnMVhrdGVwVUU?oc=5",
       "domain": "The Times of Israel",
-      "lat": 32.1873874615183,
-      "lon": 52.966136152510266,
+      "lat": 31.857135424453777,
+      "lon": 52.80339345742536,
+      "color": "#ef4444",
+      "category": "attack"
+    },
+    {
+      "title": "Is Iran an imminent threat? Eisenkot, Netanyahu will continue to clash over Iran - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yai04bVltbGdicTAySVQ4N2pfZGNLZjhLVEtDaElic1NxSk5NVGxISlktcUZSNURmRlZ6dGlMUGhvc2RyZUt2VzFnTDJ3ZThOdjZxZWFnUFAyajE0VWxHRDNtNjFocFItUDNtdFZYN3hOdERvYW5wczJsQQ?oc=5",
+      "domain": "The Jerusalem Post",
+      "lat": 32.00540899876473,
+      "lon": 52.71459748320831,
       "color": "#ef4444",
       "category": "attack"
     },
@@ -15,8 +24,17 @@
       "title": "Saudis parry Houthi missile while Iran vows to break US blockade | Daily Sabah - Daily Sabah",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWEVUdFQ5U09wRTdScTZvMUlwNHhKXzVfQWRObzFLU1hpdmJFOVhpWktoRDhtcjJhN2llVUtVdlhiTUt5ZkNtMFBQMG56cThYd1FhZU9fNTd0ck9GVnVkeGh4V3ZrTnRkdlFndk9xaURSVTlSWV9zQWJEblM4a0R3WmZuV1VWWm40cHJWNWpaUHdLazB4TzVicUg2WTRzQThGb3NYeEV1bzJUUdIBrwFBVV95cUxQaVhRc19pTVVuMndyZVEzLUo0WmlvWmkyRm8wX29PNGt2dWtQc2VyUm11bmRsR0N1V01ubnA2Mk9fMjJFZm93bFBoc2dzM2pHWDJnQmxPS0dQVXVXUWdhREk0RXp1a2Z4Ui1hUm9USG9zanJRTVRFbUdXZGctbDh1X0pMR0lnLVdSU2tZS19hWnpVc1RUYkdERk1DbHZqRVFueF9RYmJJOTJ0dUdjX2E0?oc=5",
       "domain": "Daily Sabah",
-      "lat": 31.84073310519861,
-      "lon": 52.796487161341865,
+      "lat": 32.21391162225953,
+      "lon": 53.24032628382569,
+      "color": "#f97316",
+      "category": "airstrike"
+    },
+    {
+      "title": "Iran says it's behind a drone attack on air base in Kuwait used by US forces, and other Mideast news - AP News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVmQ5SkNKVnJ6X3o4UkJXamlrR2Z3akJPc0VKZUlQTFBpRWF1NDNZOVoyNW5XSi1nUWhEcm5oaUg5UkRycTh2blZqZ0duaENmcE5SZzFLUlltZk5oWGNKa2hldFhLOFNQaWJta2dWQV9IcWRnLVdSblFPb1Jfa3EyNl9WYTF4SWtqZHVSV0wzamRySWx6bHoyUG4tWENUekV5d2RJRG12TDV6U3JjYlow?oc=5",
+      "domain": "AP News",
+      "lat": 31.97489771580413,
+      "lon": 52.99657470209372,
       "color": "#f97316",
       "category": "airstrike"
     },
@@ -24,44 +42,8 @@
       "title": "Top general’s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUTRHYlpHMWcxbXNqVDZtNlZWVjBKdmZfNzNoc0M3ams3RTBJOXJqRVotcmprUTVMbThleGFlek5uQVJpX3BfMC11M3lWNjBHMUNiZjNjajk2a0RWbktQenc5QlUzR3R0ZmtrSEwyRVl0NWdoblktUTAxeFFDd3Zvd2FIcVFEaXpCU0JTeXNzOWNhN2MtNElHcFJwWEhVRDlOMjVhQ25ZTHpObFROWURfQXpwZTdQM3BuY0NLTHNDYkR6ZWN4WkhXUlBSMUh0WlVQT19wOWlYdk0?oc=5",
       "domain": "The Washington Post",
-      "lat": 32.2640906312284,
-      "lon": 52.76023508422292,
-      "color": "#ef4444",
-      "category": "attack"
-    },
-    {
-      "title": "Iran says it's behind a drone attack on air base in Kuwait used by US forces, and other Mideast news - AP News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVmQ5SkNKVnJ6X3o4UkJXamlrR2Z3akJPc0VKZUlQTFBpRWF1NDNZOVoyNW5XSi1nUWhEcm5oaUg5UkRycTh2blZqZ0duaENmcE5SZzFLUlltZk5oWGNKa2hldFhLOFNQaWJta2dWQV9IcWRnLVdSblFPb1Jfa3EyNl9WYTF4SWtqZHVSV0wzamRySWx6bHoyUG4tWENUekV5d2RJRG12TDV6U3JjYlow?oc=5",
-      "domain": "AP News",
-      "lat": 32.25193586119299,
-      "lon": 53.24634052014999,
-      "color": "#f97316",
-      "category": "airstrike"
-    },
-    {
-      "title": "No More Red Lines: Iran’s Shifting Missile Doctrine and Its Technical Pathways - Al Jazeera Centre for Studies",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZmRnTE5HbTViRi1EeURiODJMYjJfME8wbjJxVlRIblA3bFc2VFBjUWpCYXFKdmkxWWRoLVpucU50NUlMcVJKOGh2Nmsxa05TVy1sUDRWeXVoaXdieTROZ0gzNXpwamV6VS1WSVFjb1A0WXdfRGhwaFdQajNIRzUzb1NtM1dIOW81MFg2aU9XMkNBdlJGRk9IbEJXMy1GRkNrb0lKd2FtZ0xoazJaVklONmV6bm1DVEdrVmw4QXZfelBMUzloaGc?oc=5",
-      "domain": "Al Jazeera Centre for Studies",
-      "lat": 31.7708895427538,
-      "lon": 53.21217916304858,
-      "color": "#f97316",
-      "category": "airstrike"
-    },
-    {
-      "title": "US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNGtoNFplMndqOHdrcjM3bG45Njg1REcxNUJwUVVWdXRzWW1rdkNsVjRVTWtDd0RzNVktRkZpUFVoSlk0SlFIcWhLRWk0enB4VGpIbGJhcnAtc3Bob1ZPVHNHUVlxdUZzeU9jeVpZeFB2N0J0bTluMjdCcU13V2U5cy00djhadmw2SlZFWlQ2ZmE4VzZldDN1cmNzWWFZNFI50gGmAUFVX3lxTFBMYS13LTAybzRZR05jVkE5dnRvMnpVR2ZPd2ROYmp1WTRWNnRKQU45TnNuSHpjQTUyYjg1RDJwYzJxdW5UbDRyWWQ0V0h4XzlrYXN6M2hNakI2dXJxTTJHV3F5UXNMSUs2RjVjWWZMUXpmeWltNXE3cVNqRGFnYXpTVU9OeC1KZlNWRTdoN0YzZmZtUGRlNFFSaHNReWtQelVmUmVKSVE?oc=5",
-      "domain": "Fox News",
-      "lat": 31.967178778408318,
-      "lon": 53.05364890724528,
-      "color": "#ef4444",
-      "category": "attack"
-    },
-    {
-      "title": "Eisenkot, Netanyahu will continue to clash over whether Iran is imminent threat, strike possibility - The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yai04bVltbGdicTAySVQ4N2pfZGNLZjhLVEtDaElic1NxSk5NVGxISlktcUZSNURmRlZ6dGlMUGhvc2RyZUt2VzFnTDJ3ZThOdjZxZWFnUFAyajE0VWxHRDNtNjFocFItUDNtdFZYN3hOdERvYW5wczJsQQ?oc=5",
-      "domain": "The Jerusalem Post",
-      "lat": 32.14811597292712,
-      "lon": 52.71304019975767,
+      "lat": 32.19858333147697,
+      "lon": 53.230876397831096,
       "color": "#ef4444",
       "category": "attack"
     },
@@ -69,71 +51,161 @@
       "title": "Iran War Maps: Tracking the Mideast Conflict - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uUWpBOUw3b05zUlRrZFVqbThvSTc1elBsdzItdm4tR0M0eUYzSWN1Qm45RGp0R0pLbzJLekxiZ3JBODRlSjB5T2hIMThDVG12NG1zcnVKYzJNYnhqdFE0MVUtcU5VUWR1UkJ6dWthdVRvcW5t?oc=5",
       "domain": "The New York Times",
-      "lat": 32.22146759797642,
-      "lon": 53.19138006299956,
+      "lat": 31.862629613729155,
+      "lon": 53.203564045945924,
       "color": "#ef4444",
       "category": "attack"
+    },
+    {
+      "title": "No More Red Lines: Iran’s Shifting Missile Doctrine and Its Technical Pathways - Al Jazeera Centre for Studies",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZmRnTE5HbTViRi1EeURiODJMYjJfME8wbjJxVlRIblA3bFc2VFBjUWpCYXFKdmkxWWRoLVpucU50NUlMcVJKOGh2Nmsxa05TVy1sUDRWeXVoaXdieTROZ0gzNXpwamV6VS1WSVFjb1A0WXdfRGhwaFdQajNIRzUzb1NtM1dIOW81MFg2aU9XMkNBdlJGRk9IbEJXMy1GRkNrb0lKd2FtZ0xoazJaVklONmV6bm1DVEdrVmw4QXZfelBMUzloaGc?oc=5",
+      "domain": "Al Jazeera Centre for Studies",
+      "lat": 31.94312711807725,
+      "lon": 52.81530013405167,
+      "color": "#f97316",
+      "category": "airstrike"
     },
     {
       "title": "EU adopts sanctions against Iran over French supermarket cyber attack - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS19EMFVONXJNR1RDcU50bWdDRjJEMTdjbnBhU084SFEtUzFLbnNJcUhDaHkyMlViVXUyazNfa2U4TVNBTjJtMEhSOHpENldtX3VBTDNIYWlaMHdrcEViUk9WMkoxT1FOU25aR1pXelh1QUl1VEMwcl96OUVFT1k2TDB4ZUMtb3RBR1ZDQmJSc0h4NHhfMHNtdVhjTzZxaDNDb19NZS1ROGpZUk9GVGdsSkUxNzIyM1JpbEh0OGdSckI?oc=5",
       "domain": "Reuters",
-      "lat": 31.8932065592966,
-      "lon": 52.80840489802672,
+      "lat": 32.07923268903734,
+      "lon": 53.21645011225274,
       "color": "#ef4444",
       "category": "attack"
     },
     {
-      "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital - NPR",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVNZM0k2S19KRXNrTVB2dXphNFh5RExMQ2UxRHdXVjV5eWdEMi1EZlB5cnpVWWVQc0RaTkZvajNiS2VsY2l1YUVvWEkxN0lpa2hKZ3ZxdFNiX3N5WURuM3FrMkRRNkEwZ1ViN3VoT1UzZ0d0UkZFYlJJS3d0ckpzcDBMUkhUZUVITERV?oc=5",
-      "domain": "NPR",
-      "lat": 31.735569247964538,
-      "lon": 53.23129774090938,
+      "title": "US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNGtoNFplMndqOHdrcjM3bG45Njg1REcxNUJwUVVWdXRzWW1rdkNsVjRVTWtDd0RzNVktRkZpUFVoSlk0SlFIcWhLRWk0enB4VGpIbGJhcnAtc3Bob1ZPVHNHUVlxdUZzeU9jeVpZeFB2N0J0bTluMjdCcU13V2U5cy00djhadmw2SlZFWlQ2ZmE4VzZldDN1cmNzWWFZNFI50gGmAUFVX3lxTFBMYS13LTAybzRZR05jVkE5dnRvMnpVR2ZPd2ROYmp1WTRWNnRKQU45TnNuSHpjQTUyYjg1RDJwYzJxdW5UbDRyWWQ0V0h4XzlrYXN6M2hNakI2dXJxTTJHV3F5UXNMSUs2RjVjWWZMUXpmeWltNXE3cVNqRGFnYXpTVU9OeC1KZlNWRTdoN0YzZmZtUGRlNFFSaHNReWtQelVmUmVKSVE?oc=5",
+      "domain": "Fox News",
+      "lat": 32.19291479798321,
+      "lon": 52.774213692799904,
       "color": "#ef4444",
       "category": "attack"
+    },
+    {
+      "title": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd2JTdzk0Z1pqaUxESkNKVG90WHd6VW1WdUgwV2pXUGhvSzh6NmRycThVREdhUFlvRjkwWGNnWjE3bEVEM2t5ZmNPTW1jZEVXdGtieThMUVdTcDdRNlhqVmpvY3ktYWVzYUE0dV9IOU9DRDZYLVVIUFh6b2VsZUM1bTdiLVVJM3lDZy1FOEtWNnhqWTVjWTE5STNVRW9LVnB1cTJWc2lPQ3Qxd1Mt?oc=5",
+      "domain": "WSJ",
+      "lat": 32.29239181814147,
+      "lon": 52.85158071444717,
+      "color": "#3b82f6",
+      "category": "naval"
     },
     {
       "title": "Iran Claims Strike on U.S. Base in Kuwait as Economic Pressures Mount at Home - Jerusalem Center for Security and Foreign Affairs",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVhTVFFqNVdoaDdTYUduQ3BiYWM1OF9TZjdaSWJVZ1hmdVJRcGFiLUFqSk9CcVI1UERYMVB3d3VLUFBHT05mUndNRk5rbDh5T0ZZa2xBeWpMOWIxNks0TmsxdjljWmpjTWR5LTV0d2VfNkwybFhyYmdwcXl5ZjVLTVBNbDh0ZWEzT2ZkZG01SGdxenVaNGtnYlRB?oc=5",
       "domain": "Jerusalem Center for Security and Foreign Affairs",
-      "lat": 32.21004700733791,
-      "lon": 53.08827773217924,
+      "lat": 32.03150670288403,
+      "lon": 52.742920935729714,
       "color": "#ef4444",
       "category": "attack"
-    },
-    {
-      "title": "Tehran may soon launch preemptive attack on US ships enforcing blockade, Iranian army official says - The Times of Israel",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdU01cnVmX1psT0FYUEd5TFdoNkJpa2d6dldfc3ZWZlAtbFl4UTh2eTk3SklLWDdzVTgxRzdfaHFESUxBOGZ2aENVNU9uRUo4QkJPQmpSd3IwQ2toNWlXZlR3am0tNVV1b0pqQU40aDJqZVNKWEpCNDlXZ0o0ZkEzNXE1QzhNUG5tZzItWlpqOFUtTlpnNHFGZHBtbGtsRDhoTktld2FpWkdIWk5neVg2NUVOTEVqSDA0RlRVQlNPcXFFdUc0al9rR0tjVDV4VXNqcU0zaHpzTmUzdUJI?oc=5",
-      "domain": "The Times of Israel",
-      "lat": 35.97605487176098,
-      "lon": 51.0931432480368,
-      "color": "#3b82f6",
-      "category": "naval"
     },
     {
       "title": "Iran claims a drone attack on a Kuwaiti air base used by the US military - AP News",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR0JvRUVPY0pqMGg3SGpldHFaTTlsdnZ2NnVtUFBVNEF4VXdzdDNxZEx0NmQ1THRWQjBnXy1FOUtnOGl0MVVxd0pBSzUyS1RaUEZEVTBIckZqNUhGdm9SckZoeDdvOTA5NzJ6RmxrYnY1dnRhaDJKNjMyb0dua1JYV0ZsVVVjTXFNbVhjSjZvSWtnVmRUTlZj?oc=5",
       "domain": "AP News",
-      "lat": 32.077548110417816,
-      "lon": 53.228135225089325,
+      "lat": 31.95075890077452,
+      "lon": 53.17985958018512,
       "color": "#f97316",
       "category": "airstrike"
     },
     {
-      "title": "Pentagon approves first conscientious objector discharge of the Iran war - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzFfTklyRDRPaWFYQk90R3FYSTd1Ukw2a0pzTzRzcmJrZ0xzWjM3MGd2THg3VjhLZG5MZnNPNnJZTEl2TDk5RU03emRLMFhUdWg5TVR5NWJfTUd1c1FhM0pMQTZfY1NYSDIyU255cmFrYndRY0g0NGxhV3NQVXZ6ajVQY0pWaXpYd2JjUjZ3S0hQYlNzcTRPbG1JRUJ5SEYxRmg2bW5PV3hYREVTaW5iSlFUck_SAboBQVVfeXFMTWZSVGl4aUE5M19QX0QyN0dzV01pQWMzRkpYclZCVEVXczBBSW9NWTdOWWJmMzNmMl9PTHgwVWliT2tRMjRaUk1iOHdVd2RNd2NOTlA3Zkk5SE1mME80dl9fZExDd2FYTnpBRGpuRHZwR2Q0X2FtWk1fanlpdmdnZXpWZksweHRvZkZ0VGVEQXl5OHlvUVZaMTM0cnF5aF9ENno5dWFhcTF1TDJkZFdNenpXZ01BOWNicDNB?oc=5",
-      "domain": "Al Jazeera",
-      "lat": 31.726655601659267,
-      "lon": 53.090870017538606,
+      "title": "U.S. endangered civilians by boarding troops at hotels amid Iran war, report says - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeWtBanE3ZVBYbVFQQXNwZFlkNm52YzhOR2hKTEFXTWRtX3B0MkxhdWJNc0FtSDdjeF9Rd3R4d2h1bTlMR2JtY09lSl9FZVAyMll5Z01zM01UZF9MVzhYU2g0MFJEVjgtbnZTbEdORUt1ZFh1cnQzbjMtZjAxQjgzOHJUQU9uTG42OFdMZF81Qy16dkUzN0I3ekhCeDFZZXAwenJOQXRpMTNRWEtMRzFOYWVKMzhkcVl3ejExUExVT2sycVZSWHBYZWhqYWxGZE9z?oc=5",
+      "domain": "The Washington Post",
+      "lat": 32.29454821805107,
+      "lon": 52.93067699457028,
       "color": "#ef4444",
       "category": "attack"
     },
     {
-      "title": "What’s behind killings of state-linked Muslim leaders near Iran’s borders? - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc21fZUQtaGh6S1lfWGVZUUlqOXc1WWVNa3Y0WlpDaHQzUFFzVkdnM1o2SEYzclpJd3dBUTlDdnZHX0RvSXNVRjlkOHJkX1p6S0UwOTUwbk12LWw3dWRpVEVQU1ZrX21aeVBrRlpDa0IzMmNzNzhTdmtxLUphMHRxZFBSa0Q5NDduTWFwVXkwYm5iaTJ4RHpoOTY5Um1DeFY4dkQwdzVfN3VXY3ZtcGxfRzNQc9IBuAFBVV95cUxNZENFSGdveEhaeGFkVjB2NUptWDFEZXRKejVzSXdnRWJxNlZTVWV3V1ZCTHE4QzdzNEpGX0RwT0tyNzVYSmlLNWFDWE9kYnJQRGhxX2hodDdTcjl4UkJqZTdSS25xS3BuMVJZbzhCSlZuMXFLZ25FWXRBRXBDekNtdDZfQVhJSmh4bkp6V0Vxc0d4WW5vYmhfZHd5OHNEOWpkeHFYZFV1cmUweHZjMjRsbkF2RXZ4aW1s?oc=5",
+      "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWFYZHZSSE1vV21yMDB3emUyRWxSRHNLbVE5UmFoLXNic3NOajNkdENfTjNZc2FXRnlhaldpbzY3eUdwX21NX2NMcnRHVm9nVWJoSlltOXFXbHd1bVNzb29YMFp0Y1A1a2tNQUhaMFdIVzloamlEV0Rsb1VXMEJ2eHZ0TUtmRzhrTzYzWDJ3Z01TLUswZjlqSA?oc=5",
+      "domain": "The Guardian",
+      "lat": 35.06581462950436,
+      "lon": 37.977517626896685,
+      "color": "#ef4444",
+      "category": "attack"
+    },
+    {
+      "title": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5",
+      "domain": "Reuters",
+      "lat": 34.84448426563977,
+      "lon": 37.76419674727169,
+      "color": "#ef4444",
+      "category": "attack"
+    },
+    {
+      "title": "Israeli strike kills four UN peacekeepers in Syria: What we know - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUDJ2Nk5DUWxaSkJabFl6OW1xVWNWbVh3ckRJRDZSRGFsLWNHbWxpTWE2RXByd0NucHJjWV9aVDRieTQ5Q3MyWDFpYXkwN21IbGpMc25FLThVQ1VUQUdtUHk3Z253ckRncWJhd2Mzemphay1XckVobmt1aTNnNlRELXh4cmhqSkNMSEJQa2VxYXEyQk9pRXktdjd5aEJGaGc3MzBNaUkxWU3SAa4BQVVfeXFMTU04VlVDOEY2WFF2T1U0c2R5Y3gxR2M3R2ljNG1udEp6aVVtLVlXZVhLMzVna1ZWaUZ0MHVaWTg0UTVpcktsNk8xTWNhWE5RcEtOOVF4b0J5UHJ5ZUI5UUxjNVJQYVhGZmlJVE5JSllRNWplcEZEaWVaVXdHTVVkQ3VWZUo5c2NCdTdUUUd0dG84a0t4QXhVSFZRREswNHctOHVwbExnazl1RmdXWGxR?oc=5",
       "domain": "Al Jazeera",
-      "lat": 31.7475342906332,
-      "lon": 52.998957227346864,
+      "lat": 35.28844289882209,
+      "lon": 38.22790115964714,
+      "color": "#ef4444",
+      "category": "attack"
+    },
+    {
+      "title": "Four peacekeepers killed by Israeli strike on U.N. facility in Syria - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVTk5b3VCeHFkdllZVXhLdkprVFVuNkhSbGN3QlFaakxiS3ByWTZEMng1NHBhbnJWSkFCSGdrbGFhYTIxVW9XSkRpbF9OT1ZyMzZCUVlfVHcyTXBxYm1GbDFQSl9PMlRTdGU3Qy02bEFQMlFucExyd2JILXd4TUZfZ2p3M212Qmd2NFBmNFUxcmpOZ09VRERQbGVZZE5aZlZpZzNlX2NxRWhNVjd5MXBwb1ln?oc=5",
+      "domain": "The Washington Post",
+      "lat": 34.715147254012294,
+      "lon": 37.95338719310884,
+      "color": "#ef4444",
+      "category": "attack"
+    },
+    {
+      "title": "Türkiye condemns Israel's unlawful attack on UN post in Syria | Daily Sabah - Daily Sabah",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYURiUG1VUXNUZEl6dFRFdmJxME5jdGZKaEV1SERDR2NSN2k1MjhqSW9WOFM4eUxNTWlRVGJwUXRGSkFSVm9LcVV2VmNiRTU0MTZoLTgwX2pKSlZ2QllKWHd5Zlg1SGpQNjNWY2JUcFhFNVFKQkZ0X3UyWGVka1BnM2V1ZmQzUHI2U0htTnVndU5naFM2V2tOemtDdUdiMDRiWlBXRHFmVGhLZ9IBrwFBVV95cUxONDFIMFc0dVpIVmdLUDRLU3VodUVDWGJlRXU5MU1wdzNzWkllZk5HYk1Ca0JYOXQ0dXVNWDFKX1FvMjhZX01vODF4YmU0ZEdPd3I2cFBSYlAtZmRTRnJYcFZhdU40U2ZnTU5udWYwMkhJeXhaejBJOGlmT1k0V3VzelQ3Q0x4UUdBUjBaTlMwU09hb2hqcTFxdkdzTG1UU1d4Zm9BWEtmNXlNYndncGtR?oc=5",
+      "domain": "Daily Sabah",
+      "lat": 34.87042817767816,
+      "lon": 37.71233867548275,
+      "color": "#ef4444",
+      "category": "attack"
+    },
+    {
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnOW50WlNDM0o5SnlqNjBKa3pZSC1pRUV6b2pPeHQ5ZElTYzZYbVdmWnV5UUl0V1gxdkdOa1NySUZLbFRDR2ZldEZTZTZPVmhIcTJra2hwT2Y3Q3c?oc=5",
+      "domain": "BBC",
+      "lat": 34.72734960506416,
+      "lon": 37.9897900942505,
+      "color": "#ef4444",
+      "category": "attack"
+    },
+    {
+      "title": "Israel kills four UN peacekeepers in 'accidental' strike in Syria - Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVVpST0FGV3FaRkYzdXlqMHFnX1JObzJta2Z4dUVuMlJ1U1VNRU15YnBmTnktaHBZSFM3NGpIYUJFR1dIWGlnbk1jNHZsQW5GUjdpb0hrRnVCSjE5MXRkbnpLcWUxWXkxaGdaRjFQNFAtR0gxWW1MY0xqVWNiUnNFWXZxakNBUzNsQm00QjhnS21HalMyLThZZ2g2bzRuLWFYeHY2QWdNT01jTHh4UFVDMEpwcFc1Ym1tUGNJM3BveVdHeHdfUkY2bl9JWWQ2dW5zN0pF?oc=5",
+      "domain": "Le Monde.fr",
+      "lat": 35.01642172688135,
+      "lon": 37.71623732330186,
+      "color": "#ef4444",
+      "category": "attack"
+    },
+    {
+      "title": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQejdJNXkycE5SZHQwY3BFWThXdE94bzVCTVE2YlhQZmFhWnJaX2s3eHU4dGhUallSRFNGTHJCUFhjOS1DNmY2bU1GNl9aa3JwWDNPd3Bja3lMbEhsUzZvdU5NMWJqRDB0Tk85b3BET082MC03M1BwQ3VIY1Z6ODA4SUNLdkJBUzc0VUNjSzB3?oc=5",
+      "domain": "The New York Times",
+      "lat": 35.00859062874382,
+      "lon": 38.10259417631557,
+      "color": "#ef4444",
+      "category": "attack"
+    },
+    {
+      "title": "Israeli strike on UN site in Syria kills three Nepalese peacekeepers and injures a dozen others - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSFhWUjA5NmVXVHk0QkFoSUR3SmRPbVRjWmxvNlUyNHM5RWdvOGR4TzJjLXBnLU9RVzRhQXJlVE93Q09hYnRCdU1UVkQ3XzAyRTJ2RFJialBBZjdoMVp6S1BQQ09FcWg4Mm4taU5jV2pwYmc0QzFOcnhkY21SSUJDSTRqRXlEa0tiLXJKbXgxSEZzZE51VUhHS3Bhd0NEbEJKRGNObHZTV3AwWHVmVEdSVWlpU0hibkQ0aVEzYWZLT3dFTTct?oc=5",
+      "domain": "Euronews.com",
+      "lat": 35.282449939645154,
+      "lon": 37.99050182281267,
+      "color": "#ef4444",
+      "category": "attack"
+    },
+    {
+      "title": "Israeli strike on UN facility in Syria kills four peacekeepers - ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaUIzcmpzS3VrY3RkZkZMWVBhRV9mR3hTbDRIT0FhbTRqdVp5QVppX2k2cDI0amsxYkd1X3BobUFaM1BUenJlUmhaQWVURXBYMFh4c2c2RUNfbDhORGk1ZE41WDRNTEtYMFhZcHU4YUh1czdNT2Y5TjZ4MWd6ZWFtc2ZjaXM4YUJ3?oc=5",
+      "domain": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "lat": 34.951773903588176,
+      "lon": 38.15520211149772,
       "color": "#ef4444",
       "category": "attack"
     },
@@ -141,17 +213,17 @@
       "title": "Red Sea Rising: The Houthi Challenge to Saudi Arabia, the Gulf, and Global Shipping - Time Magazine",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaEVPU1FvSTFaczdZSHJPX0pfa216c19vZGpjMDQ2aldPcEZBMkwzUkhCbWtmeW1KajUtaWJraWFXX1VBU2s4YnZISHBXZGJXcEN0a2hWRVhBLXVBVGllemlrN2tISkQtbzhveUFUSTh1eUZUMGNMWnBCcGpha3h2RHFaOVJEajRPSmp3LUJsN0FTbTV4MTBLaHpHUnVNdVA4cXgyWHptOWNpVUljc3NvVkZKSWdzRmow?oc=5",
       "domain": "Time Magazine",
-      "lat": 15.760598645796899,
-      "lon": 41.160874423028254,
+      "lat": 16.269772691089535,
+      "lon": 40.936546153549315,
       "color": "#3b82f6",
       "category": "naval"
     },
     {
-      "title": "Saudi-linked tanker sunk in Gulf of Aden attack, four crew missing - Lloyd's List",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmJvcWpxcGVMU0dhcE9kVEhfMEF2bXczVGVKcmg3dDZ0WTg2WUpTVUtXZTFEY0RMV0xidkFhdE5iSWcxYUF0c2pfd1VacEVrY2t4X29fZTFwRzVSaWlZdmRtNHlUNmtpVmV4YVh6VUhrQ2wybzQ4Y2RpSDcwaG9ZNlNkb2ZZZEg1Zk15aEd6T3NtWWRGLUctSzJfdS03WjlrM0tF?oc=5",
-      "domain": "Lloyd's List",
-      "lat": 12.782407346357815,
-      "lon": 44.9850176065963,
+      "title": "Tanker Sinks With Four Seafarers Missing After Attack in the Red Sea - The Maritime Executive",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeVIySFVuZlFoZkJnZXozckpXTXBvX2F1cFg1QlREM0RlOGxGN0pSRkdFeS1veWx5VTBaLUY1eHBKc25Ub1BicFNQem5vMEtqOE5GSFoyYVZaRC16TkxLTFAycm53Y2RCLVVfM2hjdDk2MzVzSnMyb1FONEZ0aUpKeXVXY0NHdw?oc=5",
+      "domain": "The Maritime Executive",
+      "lat": 16.28176463404192,
+      "lon": 41.03548140762703,
       "color": "#3b82f6",
       "category": "naval"
     },
@@ -159,8 +231,17 @@
       "title": "Red Sea shipping grows but remains below pre-2023 Houthi attack levels - The National",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeGxVcVFLTFNFaV9IeUZUeE5lLXlFSnhZTVhSWVpVRVZZLWZuOWhkWmIxUHVOMXRWeXpIWEZ3V2tXYzFlaGtoWmtwVjNoTTlVZ0dFX0RhS1F6YVhmRTFISlhmMTdhaVdUdFdtN2tWcG5JSzFfc0RoVGF4RllBQlBYNHp1WVhaNm9sNnpIbUNia1pzRFNCbHdIZjEyNlFuYmg0VHR1NUhJTDJ4N0x1TmZTQXJqVGZndmdTdTJWOGplTjJWQQ?oc=5",
       "domain": "The National",
-      "lat": 15.982980412921023,
-      "lon": 41.021836425610964,
+      "lat": 16.1345536757783,
+      "lon": 41.28375030887965,
+      "color": "#3b82f6",
+      "category": "naval"
+    },
+    {
+      "title": "Saudi-linked tanker sunk in Gulf of Aden attack, four crew missing - Lloyd's List",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmJvcWpxcGVMU0dhcE9kVEhfMEF2bXczVGVKcmg3dDZ0WTg2WUpTVUtXZTFEY0RMV0xidkFhdE5iSWcxYUF0c2pfd1VacEVrY2t4X29fZTFwRzVSaWlZdmRtNHlUNmtpVmV4YVh6VUhrQ2wybzQ4Y2RpSDcwaG9ZNlNkb2ZZZEg1Zk15aEd6T3NtWWRGLUctSzJfdS03WjlrM0tF?oc=5",
+      "domain": "Lloyd's List",
+      "lat": 12.679770556459518,
+      "lon": 44.9635144101689,
       "color": "#3b82f6",
       "category": "naval"
     },
@@ -168,8 +249,8 @@
       "title": "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNl8yck5IT3JpTWh2MWJCRXI5NFhvUVVSbzlGYkxfU2QwdWJNQzNCU0trYzFBa3daWGZ1S1dxdjNsbEF6dWp1eEkyWWhQTTdoOHhMWHUzUlJYWXZJeDByX2tzcVVvM2RMN0dUUkNyNzQyMDFIczd4QnI1Y005MkVnZWhKM2tXbm9MeTJ6b2xVSzBPcldWQmxwTGVSVmlNRGQ5a3ZTckNsRzNvU2RWcHZYa25ZSGkxdXRUMVE5bHBnUEZIcDg?oc=5",
       "domain": "Reuters",
-      "lat": 14.86424307654491,
-      "lon": 42.82340150442317,
+      "lat": 14.880335372629625,
+      "lon": 42.77900956600839,
       "color": "#ef4444",
       "category": "attack"
     },
@@ -177,8 +258,8 @@
       "title": "Houthi Leverage over the Red Sea Escalates Threats for Africa - Africa Center for Strategic Studies",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ja0x1Q0t3cmg1aVFDeHlXNVEwUmFwQW8wc0hpZkFFeHVzQmFsSFYxTkp5Sm9MQ3p6RE9hdy1CX0pWSWFaWEpsZGl1M2RaMTNEZjVHVEMyM3B3b3RDUUsyRXdCVnZyZWlSMktJVWFxUjc?oc=5",
       "domain": "Africa Center for Strategic Studies",
-      "lat": 16.189639688118056,
-      "lon": 41.22137042685481,
+      "lat": 15.768721566981277,
+      "lon": 41.19348022212616,
       "color": "#3b82f6",
       "category": "naval"
     },
@@ -186,8 +267,8 @@
       "title": "Houthi gains around Bab al-Mandab raise risks to Red Sea shipping and global oil markets - ACLED",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeE9pZVlUS21VMDItWmYtdG1zTXdHS0FjY2dMMWRDTmMwRWthNjhaUmp1NzJSOTJsZHV3cGt5WllCaHI1MHg2WkQzTEFBTGJMemRRYzlMYVZaeWl1NVV0UHNBQWFTc20zOGVUY254MnBwaWFtc0ZNOVhVbG1QbjhGZFkzSWNnWlk4d2dUMHl3eXhpS1RMdzdKSmQyTDM1ZHVKME1aOEViUU9hZkktb3Z6ZnV1UDc?oc=5",
       "domain": "ACLED",
-      "lat": 15.75774790081836,
-      "lon": 41.01438400603086,
+      "lat": 16.100057060783513,
+      "lon": 40.80569390868229,
       "color": "#3b82f6",
       "category": "naval"
     },
@@ -195,8 +276,8 @@
       "title": "Saudi Red Sea port calls plunge as Houthi threat drives shipping dark - Kuehne+Nagel",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX1pUSzNpM1Ftckc3dHd3emhBWUtReTRKdERCNDlzeHRhZDdvdUhVYVRjYkJ5QWF0LXlxSkRMdmdBTDVXMW1oVlpkYWQ5UV9CNWFmUXpKcjlkeUJBbGRWNHhzcmVESkxObkVfRGFjb0ladmI5MUNQeW5VbXRxbjR2akVfZmx4X1VGQ2NxUA?oc=5",
       "domain": "Kuehne+Nagel",
-      "lat": 16.102200050317435,
-      "lon": 40.95320358662863,
+      "lat": 15.925055795017245,
+      "lon": 41.250365881321464,
       "color": "#3b82f6",
       "category": "naval"
     },
@@ -204,8 +285,8 @@
       "title": "Saudi Arabia says it destroyed ballistic missile launched by Iran-backed Houthis towards Riyadh region - CNBC",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX3RJb2tCVlNMODVVQUZPemdsY0xPczZfcDNrNUpBSVpQNUUzYU5GbUFldlJFeDNaTlZSM0FOZTRudlFOS2hvR2s5SkJGTXdMQWxRendlRE1saDhvb296d0FhalN1b3ktS2dvS29uWUJOQTQxWVQ5Wno1UHVPSmU0OExIZVNPRFRPczBiUXkzUGliamdUUDFZMEYxV3Q3azJGS1hiOW5VckbSAa4BQVVfeXFMUE9NenRPdzhWejduUVc1MmZSQWtRaFhVelJmRmQtU01CcG1JZERQY3JFY3ljQ0pWYXJMWmlDTU43TG9WWG1vOHhMMWZvUlFaWE9SZVdjb3BPTUpPS295b1ZJTW03TDJBb1hrLUxRdXlIMGtfXzhoeXN0WHk2N1FVU205VWNvaFJwLXZvcEVDeS10ODkyZ1dSQjd5c1VFVHFjMVlLRmZTYTR6VkU5V0NB?oc=5",
       "domain": "CNBC",
-      "lat": 31.948046314608867,
-      "lon": 53.07063719777865,
+      "lat": 32.131735160990296,
+      "lon": 52.81415035145499,
       "color": "#f97316",
       "category": "airstrike"
     },
@@ -213,17 +294,8 @@
       "title": "Iran warns Amman after alleged US attack originating from Jordan - The New Region",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QVGJ5UmNmZkFBMzFwM2cyVHQxMHI5YmFXeGIwcEVKTkpDLVJUbUhPWldjcC1udU9wVVRmekY2UmtNN0xXdTFnclhrNA?oc=5",
       "domain": "The New Region",
-      "lat": 31.70278228672741,
-      "lon": 53.02192583913818,
-      "color": "#ef4444",
-      "category": "attack"
-    },
-    {
-      "title": "Indictment sheds light on alleged Iran-backed plots across U.S. and Europe - PBS",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS0stTGdjOGtJd1cyVXJZcG1sSkM0MUh6RzhncmRyZkU1OEs0azhxdGdsckZaVUZkQkY0d20wR0ZwUmVZODBwRWpoT1dZWk1YRElpNlNqRnc4cnUwWUM5amZybXlwTnFnMXdvUjdRMk9OUVg2eVFtR0VjWW0zZ1lmQjdaZEFWZU90SlJJYVNRYlZ6QmJKVkhTVkd1SzlHWkJZVC1tWXhjZEtmcWM?oc=5",
-      "domain": "PBS",
-      "lat": 32.22481635829785,
-      "lon": 52.75412396907177,
+      "lat": 31.88571768126096,
+      "lon": 52.827392756831394,
       "color": "#ef4444",
       "category": "attack"
     },
@@ -231,26 +303,26 @@
       "title": "Iraq condemns attacks on Kuwait as Zaidi visits, without naming Iran - 964media",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9iVnhXT0o3bGplOFNuVkl0NG82N1lHbFB1Mzg3RUpYQVdWZFhMVzBaVzJva2FzVVZrVVNmcmMyeVlpU0xx?oc=5",
       "domain": "964media",
-      "lat": 32.84709444170975,
-      "lon": 43.259613008140036,
+      "lat": 32.74975628310895,
+      "lon": 43.15437117230932,
       "color": "#ef4444",
       "category": "attack"
     },
     {
-      "title": "Iran’s Revolutionary Guard says it conducted drone attack on US bases in Iraq - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSVdZMlhMMTUzLVRpRS1IZHV1TTBINERvd09EZU9MSVIzY3Qyc0JpMEd0SXl3b2gtYlVMTWdpQ0NFT09pWXE0Tmk2NFVmZFFac0pRUDRodVVrUVAxWHRhdFdLTm1TMjhxaDhlNjJITGoyMGRRNjNKZnd1WHFwbnRIVDl3Z0JoLVpLaEFmNGxZN1pqNklOZE14SFR2Z1Y2bDFzNUlMektGRTZraGRPc3VyQ2paaDRYbkNyRXc?oc=5",
-      "domain": "Anadolu Ajansı",
-      "lat": 33.233512733245895,
-      "lon": 43.193777231894934,
-      "color": "#f97316",
-      "category": "airstrike"
+      "title": "Indictment sheds light on alleged Iran-backed plots across U.S. and Europe - PBS",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS0stTGdjOGtJd1cyVXJZcG1sSkM0MUh6RzhncmRyZkU1OEs0azhxdGdsckZaVUZkQkY0d20wR0ZwUmVZODBwRWpoT1dZWk1YRElpNlNqRnc4cnUwWUM5amZybXlwTnFnMXdvUjdRMk9OUVg2eVFtR0VjWW0zZ1lmQjdaZEFWZU90SlJJYVNRYlZ6QmJKVkhTVkd1SzlHWkJZVC1tWXhjZEtmcWM?oc=5",
+      "domain": "PBS",
+      "lat": 32.26720264123,
+      "lon": 52.97480061378229,
+      "color": "#ef4444",
+      "category": "attack"
     },
     {
       "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack - BBC",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fTm9WaE1BdWdldGRWTFpJdlhiVnhjWlUxNDN5SE45a2xMSmtkVDloX295cnJZWDhOWWhzaVFQMDVNS3JpTDhPWFJkQ2NCX1lSQjdCQm1Wbk03ekE?oc=5",
       "domain": "BBC",
-      "lat": 34.879395765424,
-      "lon": 37.849547888401354,
+      "lat": 34.96091537991621,
+      "lon": 37.8745523238444,
       "color": "#ef4444",
       "category": "attack"
     },
@@ -258,8 +330,26 @@
       "title": "\"They hit us bad\": Newly obtained footage, witness accounts detail Iran attack, and U.S. retreat, at major post in Kuwait - CBS News",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUTZvN2J2eDlaWml5TXNQYUM5LXFNX1QwdTlpanktTFpwbHMxMzZJUTNMSUlfcHBlWmdyVll4YjViZmg3eDRZRTMxZkpDUmwxQml4UmJZN01FU0E3RWhsOWtaM2prWjc5UDVpbmV3TjVGOUtqaE1BRlNoNGRiUEdGUlFza3c?oc=5",
       "domain": "CBS News",
-      "lat": 31.95336235905458,
-      "lon": 53.14274965596977,
+      "lat": 32.29498398284233,
+      "lon": 53.27518634238782,
+      "color": "#ef4444",
+      "category": "attack"
+    },
+    {
+      "title": "Iran’s Revolutionary Guard says it conducted drone attack on US bases in Iraq - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSVdZMlhMMTUzLVRpRS1IZHV1TTBINERvd09EZU9MSVIzY3Qyc0JpMEd0SXl3b2gtYlVMTWdpQ0NFT09pWXE0Tmk2NFVmZFFac0pRUDRodVVrUVAxWHRhdFdLTm1TMjhxaDhlNjJITGoyMGRRNjNKZnd1WHFwbnRIVDl3Z0JoLVpLaEFmNGxZN1pqNklOZE14SFR2Z1Y2bDFzNUlMektGRTZraGRPc3VyQ2paaDRYbkNyRXc?oc=5",
+      "domain": "Anadolu Ajansı",
+      "lat": 33.12807098184186,
+      "lon": 43.23614945464544,
+      "color": "#f97316",
+      "category": "airstrike"
+    },
+    {
+      "title": "Attacks on Jordan, Kuwait, Bahrain, Iraq as Iran launches retaliatory strikes against US bases - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SaC1oR3FYSXo2NEZkQWhxVC1lcG1zdXVFbWR3UmhubE9jLTM4Y21GLUVEQ3pFTVZwRDVrYmtuOWVJckF3MnZTU1VjQkhKNW9hN1RGVnNiVmhPSW11?oc=5",
+      "domain": "The Jerusalem Post",
+      "lat": 33.03256750998517,
+      "lon": 42.763563352870065,
       "color": "#ef4444",
       "category": "attack"
     },
@@ -267,17 +357,8 @@
       "title": "US joins forces with Saudis to strike Tehran-backed militias in Iraq | US-Israel war on Iran - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUnhldC1JdU5femNoX1VfRUkycHJIWE00Q1hqR1dhV2tpX0JWbm9pMmJjWUdod2Jib01KRjhzNTRNUU5tQ0UxZkN3eTZhcl9pVFJtYzUxRUQwcVNjWk8tb21BS2t0c0drM1hGRU9TMUlLWGtpb2RrNmFhS3ZoYVEweHZaNjM5SE0?oc=5",
       "domain": "The Guardian",
-      "lat": 35.85299816620941,
-      "lon": 51.27842323351795,
-      "color": "#ef4444",
-      "category": "attack"
-    },
-    {
-      "title": "Attacks on Jordan, Kuwait, Bahrain, Iraq as Iran launches retaliatory strikes against US bases - The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SaC1oR3FYSXo2NEZkQWhxVC1lcG1zdXVFbWR3UmhubE9jLTM4Y21GLUVEQ3pFTVZwRDVrYmtuOWVJckF3MnZTU1VjQkhKNW9hN1RGVnNiVmhPSW11?oc=5",
-      "domain": "The Jerusalem Post",
-      "lat": 33.09055068528139,
-      "lon": 43.08236889993459,
+      "lat": 35.92840073078116,
+      "lon": 51.582868028171056,
       "color": "#ef4444",
       "category": "attack"
     },
@@ -285,26 +366,17 @@
       "title": "Iran targets US bases in Iraq, Jordan, Oman and Syria - アラブニュース",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ2pkVG1YT2FRN0lDVE4xc00wRmkzZklNem9wcEFZcTZDUy1tWDhrOUdlMlZEbTJHbHpiaHlpdy1ScDRQY2tOSU16WTNoV3o3OHQ4Z01uRmJaMUVEWHRoQzhUWDNaQWI4d2VNQnBvWW9mRUFQMHB1Q2E5RFV6RVh5Y2k2TVVnQm93bThWRVhNZ0pNdm9fczdtM0dDZ2kzdw?oc=5",
       "domain": "アラブニュース",
-      "lat": 34.73789986183698,
-      "lon": 37.70842743730301,
+      "lat": 34.8073700768935,
+      "lon": 38.14233255532013,
       "color": "#ef4444",
       "category": "attack"
     },
     {
-      "title": "Iran's IRGC claims US personnel killed and drones destroyed in attack on Kuwait air base - TRT World",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BN1RQSUYxT19hSFZSY0VjLWNVR25Nc2RmQ3RuMWFWU2daaGtBRUI0WWxGd2tjMUQzVURWY0J0ODB3azI3NWMwcVRwZFBIWFhwV1JRTF9CaXA?oc=5",
-      "domain": "TRT World",
-      "lat": 31.956766813767228,
-      "lon": 53.039342137431376,
-      "color": "#f97316",
-      "category": "airstrike"
-    },
-    {
-      "title": "Iran Update Special Report, July 15, 2026 - Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRXFzYklNZFFhTVYxWTJoZDEwcTdEUFVZTmFSMThLWVR0SGxXV2x6TW1LdnJnM0RpdW9ubXV3TVI3NzVTYk9OSHRZTXo0V3RVbnpCdTNNTWVfMk1WV05zeUZrQzBFLW51U2paTDVMZTRSYl80cXc4UFBuX2NoVVpJLUI2a2NjbXdXZkVXSTFsel9VUXBD?oc=5",
-      "domain": "Institute for the Study of War",
-      "lat": 32.191739801112924,
-      "lon": 53.143108196578225,
+      "title": "U.S. Strikes Iran as Fighting Reignites Across Region - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lUlNXWlBZaE01azJKdjNfb2hoM1FYYVdzdGRFZ1F0dlBQbU9PSzZLLXhEdWcxRE01VDluUEJKVFIxdU5RcU1kOHN2U2JVbE5WWFFxVjFYeHlxR19xbFpqczA5RnVpaGtWU1QyM09pS0hGb1BWRlcwcFRDVGE?oc=5",
+      "domain": "The New York Times",
+      "lat": 32.054933218345454,
+      "lon": 53.05738954490719,
       "color": "#ef4444",
       "category": "attack"
     },
@@ -312,8 +384,8 @@
       "title": "Iran resumes missile attacks as U.S. and Saudis strike Tehran-backed militias in Iraq - PBS",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX1RjTFkzeVVSc1VTY01URmRzdE05ZDEtNFpEV0htbHlybXBkWmllbjZPVHhiMHM5RVpMeXBRMkdkMEFWcFJ3WEQ4ck1xZnQ4RkY2S2pjLXgtMEpxbThuOHJSZzUzLWxzNFF3WGxseFdIYUIzbWdtVV92SU94UTlrckg3OXZILVMzYTZOZlRDT1FDbWJvdzN2Y2FtSDVUTWg1U2VpMmlJeWxyVzdSdTMxZm54akF5aENfWDFN?oc=5",
       "domain": "PBS",
-      "lat": 35.73309306671448,
-      "lon": 51.535742486034266,
+      "lat": 35.87424933508793,
+      "lon": 51.543785918629005,
       "color": "#f97316",
       "category": "airstrike"
     },
@@ -321,11 +393,29 @@
       "title": "Iran says US strike killed four at wedding in 'war crime' as US denies targeting civilians - BBC",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByamU5TjBFcHB1R2ZhQ0UtQ2pKTHY1Y09IQ045YlRBNEtMUjV3MVJISGdMZ0dLZ0lzTkR3QTRNdGo2ZDBSVFdObXhySXBvNVYyeDBHLXptQXBxUQ?oc=5",
       "domain": "BBC",
-      "lat": 31.93109517943218,
-      "lon": 53.11879345893797,
+      "lat": 32.14326910019771,
+      "lon": 53.19780029206033,
+      "color": "#ef4444",
+      "category": "attack"
+    },
+    {
+      "title": "Bahrain accuses Iran of attacking its territory to ‘settle’ score with US - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQnZfRlIyYV81ak90RjNRX0c0eHFfVElETDhZTmZfb2F5WDhxOFk4TVRQNFhvV0x4cHJvRVlLQVAtWmpUczhfM0NraTJoblE2bHd3cENGTzhGbWlaczNBZmdZUTd5Nko2S003RmJoOVhCRlFlX2JOSXI3NldfMUszLWg4UDlKeXk1Z090Q3Zma2h3WllQTEpreDFlSGtNOXp6WU5UVXI0Tkdnb1EwYjY5SWg0NNIBuAFBVV95cUxPUE1GeWU3b1pQZkRVS3g0YjVkejJUdEhwNU90QVgxVXA5dEVBOVpzQXd6eHIwNVJkSHUySldvVWk3MGF5T25WSFlGemx0QW1xZS11bVpXdnFkYjlGdFRLRVQyczIyVnVTc1JjOFFFUkxYUW5xQWllbUFsYmlDRUljdDhhVk1udXZseDlwU3IzQjZOVVhFZElsem1HNG9OOTE4UVpYeTZYX09zZW5Za0xVUU5BZlZXeW4x?oc=5",
+      "domain": "Al Jazeera",
+      "lat": 31.955458043907267,
+      "lon": 52.841958359590485,
+      "color": "#ef4444",
+      "category": "attack"
+    },
+    {
+      "title": "US soldier killed and one injured after Iranian attack in Iraq - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93Vk9uZmtHc3J2T3I5VUZjMlVlU0lQTmFnNEg5aVdhU1p2Z1luNTZsandpY3Q3VWxyUVVFWDNrZ2FYTVRUOWxaYU53cU45RWd6bC0zeUdKTzNidw?oc=5",
+      "domain": "BBC",
+      "lat": 32.975008122472346,
+      "lon": 42.779657256205745,
       "color": "#ef4444",
       "category": "attack"
     }
   ],
-  "count": 36
+  "count": 46
 }

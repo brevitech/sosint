@@ -1,31 +1,26 @@
 {
   "us": {
-    "positive": 45,
-    "negative": 44,
-    "neutral": 11,
+    "positive": 44,
+    "negative": 47,
+    "neutral": 9,
     "wordCloud": [
       {
         "word": "trump",
-        "count": 66,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "ukraine",
-        "count": 13,
+        "count": 59,
         "sentiment": "neutral"
       },
       {
         "word": "putin",
-        "count": 10,
+        "count": 9,
         "sentiment": "neutral"
       },
       {
-        "word": "senate",
+        "word": "ukraine",
         "count": 8,
         "sentiment": "neutral"
       },
       {
-        "word": "against",
+        "word": "wants",
         "count": 7,
         "sentiment": "neutral"
       },
@@ -40,7 +35,7 @@
         "sentiment": "positive"
       },
       {
-        "word": "macron",
+        "word": "senate",
         "count": 7,
         "sentiment": "neutral"
       },
@@ -55,27 +50,12 @@
         "sentiment": "neutral"
       },
       {
-        "word": "wants",
+        "word": "court",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "remarks",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "help",
-        "count": 6,
-        "sentiment": "positive"
-      },
-      {
-        "word": "zelenskyy",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "america",
+        "word": "sullivan",
         "count": 6,
         "sentiment": "neutral"
       },
@@ -85,8 +65,8 @@
         "sentiment": "neutral"
       },
       {
-        "word": "china",
-        "count": 6,
+        "word": "federal",
+        "count": 5,
         "sentiment": "neutral"
       },
       {
@@ -95,12 +75,17 @@
         "sentiment": "positive"
       },
       {
-        "word": "court",
+        "word": "defamation",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "russia",
+        "word": "against",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "summit",
         "count": 5,
         "sentiment": "neutral"
       },
@@ -110,23 +95,38 @@
         "sentiment": "neutral"
       },
       {
-        "word": "chips",
+        "word": "america",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "scandal",
+        "word": "kelly",
         "count": 5,
-        "sentiment": "negative"
-      },
-      {
-        "word": "aid",
-        "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "white",
-        "count": 4,
+        "word": "floats",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "ernst",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "potential",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "replacements",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "hegseth",
+        "count": 5,
         "sentiment": "neutral"
       },
       {
@@ -145,57 +145,77 @@
         "sentiment": "neutral"
       },
       {
-        "word": "summit",
+        "word": "deal",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "deal",
+        "word": "scandal",
         "count": 4,
-        "sentiment": "neutral"
+        "sentiment": "negative"
       }
     ],
     "totalPersonalities": 384,
-    "generatedAt": "2026-12-16T21:59:54.178917+00:00",
-    "nextRefresh": "2026-12-16T21:59:54.178917+00:00",
-    "articlesAnalyzed": 325,
-    "matchedMentions": 141,
+    "generatedAt": "2026-12-17T02:09:46.073961+00:00",
+    "nextRefresh": "2026-12-17T02:09:46.073961+00:00",
+    "articlesAnalyzed": 326,
+    "matchedMentions": 139,
     "uniquePersonalities": 43,
     "dataSource": "live-rss"
   },
   "india": {
-    "positive": 41,
-    "negative": 39,
-    "neutral": 20,
+    "positive": 39,
+    "negative": 36,
+    "neutral": 25,
     "wordCloud": [
       {
+        "word": "modi",
+        "count": 24,
+        "sentiment": "neutral"
+      },
+      {
         "word": "india",
-        "count": 19,
+        "count": 20,
         "sentiment": "neutral"
       },
       {
         "word": "punjab",
-        "count": 12,
+        "count": 13,
         "sentiment": "neutral"
       },
       {
         "word": "congress",
-        "count": 12,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "modi",
-        "count": 11,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "trade",
-        "count": 8,
+        "count": 13,
         "sentiment": "neutral"
       },
       {
         "word": "gandhi",
-        "count": 7,
+        "count": 10,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "trade",
+        "count": 9,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "rahul",
+        "count": 9,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "india-eu",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "fta",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "kishore",
+        "count": 8,
         "sentiment": "neutral"
       },
       {
@@ -204,14 +224,9 @@
         "sentiment": "neutral"
       },
       {
-        "word": "kishore",
+        "word": "dead",
         "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "rahul",
-        "count": 6,
-        "sentiment": "neutral"
+        "sentiment": "negative"
       },
       {
         "word": "murder",
@@ -219,43 +234,53 @@
         "sentiment": "negative"
       },
       {
-        "word": "india-eu",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "fta",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "dead",
-        "count": 6,
-        "sentiment": "negative"
-      },
-      {
         "word": "historic",
-        "count": 5,
+        "count": 6,
         "sentiment": "neutral"
       },
       {
         "word": "shot",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "expresses",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "bjp",
+        "word": "grief",
+        "count": 5,
+        "sentiment": "negative"
+      },
+      {
+        "word": "family",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "sri",
+        "word": "leader",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "lanka",
+        "word": "bengal",
         "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "mine",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "global",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "caste",
+        "count": 4,
         "sentiment": "neutral"
       },
       {
@@ -264,54 +289,29 @@
         "sentiment": "positive"
       },
       {
-        "word": "expresses",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "grief",
-        "count": 4,
-        "sentiment": "negative"
-      },
-      {
         "word": "district",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "family",
+        "word": "signing",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "leader",
+        "word": "signed",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "bengal",
+        "word": "court",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "shared",
-        "count": 4,
-        "sentiment": "positive"
-      },
-      {
-        "word": "prosperity",
+        "word": "mann",
         "count": 4,
         "sentiment": "neutral"
-      },
-      {
-        "word": "hails",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "death",
-        "count": 4,
-        "sentiment": "negative"
       },
       {
         "word": "sharma",
@@ -320,11 +320,11 @@
       }
     ],
     "totalPersonalities": 295,
-    "generatedAt": "2026-12-16T22:00:03.061936+00:00",
-    "nextRefresh": "2026-12-16T22:00:03.061936+00:00",
-    "articlesAnalyzed": 405,
-    "matchedMentions": 74,
-    "uniquePersonalities": 36,
+    "generatedAt": "2026-12-17T02:09:55.731394+00:00",
+    "nextRefresh": "2026-12-17T02:09:55.731394+00:00",
+    "articlesAnalyzed": 470,
+    "matchedMentions": 97,
+    "uniquePersonalities": 44,
     "dataSource": "live-rss"
   }
 }
