@@ -1,220 +1,185 @@
 {
   "us": {
-    "positive": 35,
-    "negative": 54,
-    "neutral": 11,
+    "positive": 33,
+    "negative": 59,
+    "neutral": 8,
     "wordCloud": [
       {
         "word": "trump",
-        "count": 74,
+        "count": 75,
         "sentiment": "neutral"
       },
       {
         "word": "epstein",
-        "count": 32,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "bill",
-        "count": 31,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "house",
-        "count": 24,
+        "count": 44,
         "sentiment": "neutral"
       },
       {
         "word": "veto",
-        "count": 23,
+        "count": 34,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "bill",
+        "count": 30,
         "sentiment": "neutral"
       },
       {
         "word": "lutnick",
-        "count": 18,
+        "count": 24,
         "sentiment": "neutral"
       },
       {
-        "word": "huang",
-        "count": 17,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "ukraine",
-        "count": 13,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "nvidia",
-        "count": 12,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "override",
-        "count": 12,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "alice",
-        "count": 10,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "files",
-        "count": 10,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "commerce",
-        "count": 9,
+        "word": "house",
+        "count": 19,
         "sentiment": "neutral"
       },
       {
         "word": "senate",
-        "count": 9,
+        "count": 19,
         "sentiment": "neutral"
       },
       {
-        "word": "scandal",
-        "count": 8,
-        "sentiment": "negative"
-      },
-      {
-        "word": "putin",
-        "count": 8,
+        "word": "files",
+        "count": 15,
         "sentiment": "neutral"
       },
       {
-        "word": "soon",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "indicted",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "latest",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "secretary",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "peace",
-        "count": 6,
-        "sentiment": "positive"
-      },
-      {
-        "word": "overrides",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "zelensky",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "votes",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "claims",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "kelly",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "floats",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "sullivan",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "ernst",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "potential",
-        "count": 5,
-        "sentiment": "neutral"
-      }
-    ],
-    "totalPersonalities": 384,
-    "generatedAt": "2026-12-17T16:13:24.130736+00:00",
-    "nextRefresh": "2026-12-17T16:13:24.130736+00:00",
-    "articlesAnalyzed": 320,
-    "matchedMentions": 171,
-    "uniquePersonalities": 47,
-    "dataSource": "live-rss"
-  },
-  "india": {
-    "positive": 52,
-    "negative": 28,
-    "neutral": 20,
-    "wordCloud": [
-      {
-        "word": "rahul",
-        "count": 25,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "gandhi",
+        "word": "override",
         "count": 14,
         "sentiment": "neutral"
       },
       {
-        "word": "india",
-        "count": 14,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "pawar",
-        "count": 13,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "party",
-        "count": 11,
-        "sentiment": "positive"
-      },
-      {
-        "word": "leader",
+        "word": "law",
         "count": 10,
         "sentiment": "neutral"
       },
       {
+        "word": "nvidia",
+        "count": 10,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "hearing",
+        "count": 10,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "overrides",
+        "count": 9,
+        "sentiment": "neutral"
+      },
+      {
         "word": "congress",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "huang",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "next",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "block",
+        "count": 7,
+        "sentiment": "negative"
+      },
+      {
+        "word": "ambassador",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "mcconnell",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "power",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "commerce",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "latest",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "bad",
+        "count": 6,
+        "sentiment": "negative"
+      },
+      {
+        "word": "senator",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "politics",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "republican",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "republicans",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "panel",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "blame",
+        "count": 5,
+        "sentiment": "negative"
+      },
+      {
+        "word": "portrait",
+        "count": 4,
+        "sentiment": "neutral"
+      }
+    ],
+    "totalPersonalities": 384,
+    "generatedAt": "2026-12-17T20:53:57.312998+00:00",
+    "nextRefresh": "2026-12-17T20:53:57.312998+00:00",
+    "articlesAnalyzed": 321,
+    "matchedMentions": 158,
+    "uniquePersonalities": 39,
+    "dataSource": "live-rss"
+  },
+  "india": {
+    "positive": 46,
+    "negative": 30,
+    "neutral": 24,
+    "wordCloud": [
+      {
+        "word": "rahul",
+        "count": 10,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "india",
         "count": 10,
         "sentiment": "neutral"
       },
       {
         "word": "modi",
-        "count": 9,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "bjp",
-        "count": 9,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "dmk",
         "count": 8,
         "sentiment": "neutral"
       },
@@ -239,27 +204,17 @@
         "sentiment": "neutral"
       },
       {
-        "word": "thieves",
-        "count": 6,
-        "sentiment": "negative"
-      },
-      {
-        "word": "son",
+        "word": "flays",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "bowed",
+        "word": "congress",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "nishad",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "down",
+        "word": "pawar",
         "count": 6,
         "sentiment": "neutral"
       },
@@ -269,32 +224,22 @@
         "sentiment": "neutral"
       },
       {
-        "word": "global",
+        "word": "leader",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "sharad",
+        "word": "visit",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "peace",
-        "count": 5,
-        "sentiment": "positive"
-      },
-      {
-        "word": "punjab",
+        "word": "order",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "ncp",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "trade",
+        "word": "adani",
         "count": 5,
         "sentiment": "neutral"
       },
@@ -304,7 +249,17 @@
         "sentiment": "neutral"
       },
       {
-        "word": "flays",
+        "word": "bowed",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "down",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "dmk",
         "count": 5,
         "sentiment": "neutral"
       },
@@ -317,14 +272,59 @@
         "word": "akhilesh",
         "count": 5,
         "sentiment": "neutral"
+      },
+      {
+        "word": "seats",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "denied",
+        "count": 4,
+        "sentiment": "negative"
+      },
+      {
+        "word": "asansol",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "suvendu",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "adhikari",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "cites",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "prohibitory",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "high",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "indigo",
+        "count": 4,
+        "sentiment": "neutral"
       }
     ],
     "totalPersonalities": 295,
-    "generatedAt": "2026-12-17T16:13:32.278442+00:00",
-    "nextRefresh": "2026-12-17T16:13:32.278442+00:00",
-    "articlesAnalyzed": 469,
-    "matchedMentions": 122,
-    "uniquePersonalities": 51,
+    "generatedAt": "2026-12-17T20:54:07.760523+00:00",
+    "nextRefresh": "2026-12-17T20:54:07.760523+00:00",
+    "articlesAnalyzed": 405,
+    "matchedMentions": 80,
+    "uniquePersonalities": 38,
     "dataSource": "live-rss"
   }
 }
