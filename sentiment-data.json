@@ -1,27 +1,27 @@
 {
   "us": {
-    "positive": 40,
-    "negative": 55,
+    "positive": 48,
+    "negative": 47,
     "neutral": 5,
     "wordCloud": [
       {
         "word": "trump",
-        "count": 56,
+        "count": 67,
         "sentiment": "neutral"
       },
       {
         "word": "epstein",
-        "count": 30,
+        "count": 28,
         "sentiment": "neutral"
       },
       {
         "word": "bill",
-        "count": 21,
+        "count": 20,
         "sentiment": "neutral"
       },
       {
         "word": "veto",
-        "count": 20,
+        "count": 19,
         "sentiment": "neutral"
       },
       {
@@ -30,12 +30,17 @@
         "sentiment": "neutral"
       },
       {
-        "word": "senate",
-        "count": 14,
+        "word": "house",
+        "count": 13,
         "sentiment": "neutral"
       },
       {
-        "word": "farm",
+        "word": "senate",
+        "count": 11,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "administration",
         "count": 10,
         "sentiment": "neutral"
       },
@@ -45,27 +50,27 @@
         "sentiment": "neutral"
       },
       {
+        "word": "court",
+        "count": 9,
+        "sentiment": "neutral"
+      },
+      {
         "word": "lutnick",
         "count": 9,
         "sentiment": "neutral"
       },
       {
-        "word": "overrides",
+        "word": "farm",
+        "count": 9,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "judge",
         "count": 8,
         "sentiment": "neutral"
       },
       {
-        "word": "china",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "court",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "house",
+        "word": "orders",
         "count": 7,
         "sentiment": "neutral"
       },
@@ -75,24 +80,9 @@
         "sentiment": "neutral"
       },
       {
-        "word": "judge",
+        "word": "defeat",
         "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "release",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "key",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "nvidia",
-        "count": 6,
-        "sentiment": "neutral"
+        "sentiment": "negative"
       },
       {
         "word": "ever",
@@ -100,22 +90,22 @@
         "sentiment": "neutral"
       },
       {
-        "word": "republican",
+        "word": "overrides",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "politics",
+        "word": "state",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "passes",
+        "word": "china",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "help",
+        "word": "party",
         "count": 5,
         "sentiment": "positive"
       },
@@ -153,98 +143,68 @@
         "word": "widmer",
         "count": 5,
         "sentiment": "neutral"
-      }
-    ],
-    "totalPersonalities": 384,
-    "generatedAt": "2026-12-18T18:34:42.586516+00:00",
-    "nextRefresh": "2026-12-18T18:34:42.586516+00:00",
-    "articlesAnalyzed": 319,
-    "matchedMentions": 149,
-    "uniquePersonalities": 41,
-    "dataSource": "live-rss"
-  },
-  "india": {
-    "positive": 51,
-    "negative": 19,
-    "neutral": 30,
-    "wordCloud": [
+      },
       {
-        "word": "shah",
-        "count": 19,
+        "word": "hearing",
+        "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "india",
-        "count": 18,
+        "word": "reinstate",
+        "count": 5,
+        "sentiment": "neutral"
+      }
+    ],
+    "totalPersonalities": 384,
+    "generatedAt": "2026-12-18T22:35:37.331162+00:00",
+    "nextRefresh": "2026-12-18T22:35:37.331162+00:00",
+    "articlesAnalyzed": 320,
+    "matchedMentions": 157,
+    "uniquePersonalities": 50,
+    "dataSource": "live-rss"
+  },
+  "india": {
+    "positive": 38,
+    "negative": 28,
+    "neutral": 34,
+    "wordCloud": [
+      {
+        "word": "shah",
+        "count": 15,
         "sentiment": "neutral"
       },
       {
         "word": "modi",
-        "count": 18,
+        "count": 13,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "india",
+        "count": 11,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "bjp",
+        "count": 11,
         "sentiment": "neutral"
       },
       {
         "word": "rahul",
-        "count": 12,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "chief",
-        "count": 9,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "bhagwat",
-        "count": 9,
+        "count": 11,
         "sentiment": "neutral"
       },
       {
         "word": "gandhi",
-        "count": 9,
+        "count": 11,
         "sentiment": "neutral"
       },
       {
-        "word": "meets",
+        "word": "govt",
         "count": 8,
         "sentiment": "neutral"
       },
       {
         "word": "pawar",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "mumbai",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "bjp",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "amit",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "israel",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "claims",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "minister",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "hijacked",
         "count": 6,
         "sentiment": "neutral"
       },
@@ -254,62 +214,62 @@
         "sentiment": "neutral"
       },
       {
-        "word": "rss",
+        "word": "mumbai",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "congress",
+        "word": "against",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "sharad",
+        "word": "samajwadi-congress",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "children",
+        "word": "ecosystem",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "wore",
+        "word": "tried",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "calf",
+        "word": "hack",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "leather",
+        "word": "portal",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "shoes",
+        "word": "adityanath",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "asks",
+        "word": "meets",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "duty",
+        "word": "amit",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "home",
+        "word": "israel",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "ncp",
+        "word": "country",
         "count": 4,
         "sentiment": "neutral"
       },
@@ -317,14 +277,54 @@
         "word": "ties",
         "count": 4,
         "sentiment": "neutral"
+      },
+      {
+        "word": "minister",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "chief",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "congress",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "national",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "executive",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "warns",
+        "count": 3,
+        "sentiment": "negative"
+      },
+      {
+        "word": "social",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "media",
+        "count": 3,
+        "sentiment": "neutral"
       }
     ],
     "totalPersonalities": 295,
-    "generatedAt": "2026-12-18T18:34:53.236854+00:00",
-    "nextRefresh": "2026-12-18T18:34:53.236854+00:00",
+    "generatedAt": "2026-12-18T22:35:46.531897+00:00",
+    "nextRefresh": "2026-12-18T22:35:46.531897+00:00",
     "articlesAnalyzed": 406,
-    "matchedMentions": 80,
-    "uniquePersonalities": 33,
+    "matchedMentions": 71,
+    "uniquePersonalities": 29,
     "dataSource": "live-rss"
   }
 }
