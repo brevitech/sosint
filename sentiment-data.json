@@ -1,12 +1,12 @@
 {
   "us": {
-    "positive": 45,
-    "negative": 49,
-    "neutral": 6,
+    "positive": 42,
+    "negative": 50,
+    "neutral": 8,
     "wordCloud": [
       {
         "word": "trump",
-        "count": 56,
+        "count": 55,
         "sentiment": "neutral"
       },
       {
@@ -15,27 +15,32 @@
         "sentiment": "neutral"
       },
       {
+        "word": "veto",
+        "count": 14,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "judge",
+        "count": 14,
+        "sentiment": "neutral"
+      },
+      {
         "word": "files",
         "count": 13,
         "sentiment": "neutral"
       },
       {
-        "word": "veto",
-        "count": 13,
+        "word": "congress",
+        "count": 9,
         "sentiment": "neutral"
       },
       {
-        "word": "judge",
-        "count": 11,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "bill",
+        "word": "rubio",
         "count": 8,
         "sentiment": "neutral"
       },
       {
-        "word": "house",
+        "word": "bill",
         "count": 8,
         "sentiment": "neutral"
       },
@@ -45,13 +50,13 @@
         "sentiment": "neutral"
       },
       {
-        "word": "speech",
+        "word": "senate",
         "count": 8,
         "sentiment": "neutral"
       },
       {
-        "word": "rubio",
-        "count": 7,
+        "word": "speech",
+        "count": 8,
         "sentiment": "neutral"
       },
       {
@@ -65,12 +70,22 @@
         "sentiment": "neutral"
       },
       {
-        "word": "senate",
+        "word": "israel",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "vance",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "house",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "administration",
+        "word": "three",
         "count": 6,
         "sentiment": "neutral"
       },
@@ -90,22 +105,7 @@
         "sentiment": "neutral"
       },
       {
-        "word": "congress",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
         "word": "released",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "israel",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "china",
         "count": 5,
         "sentiment": "neutral"
       },
@@ -120,17 +120,7 @@
         "sentiment": "neutral"
       },
       {
-        "word": "three",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
         "word": "reportedly",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "vance",
         "count": 5,
         "sentiment": "neutral"
       },
@@ -140,12 +130,22 @@
         "sentiment": "neutral"
       },
       {
-        "word": "nominee",
-        "count": 5,
+        "word": "thousands",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "calls",
+        "count": 4,
         "sentiment": "neutral"
       },
       {
         "word": "moment",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "court",
         "count": 4,
         "sentiment": "neutral"
       },
@@ -156,66 +156,46 @@
       }
     ],
     "totalPersonalities": 384,
-    "generatedAt": "2026-12-20T00:22:39.375706+00:00",
-    "nextRefresh": "2026-12-20T00:22:39.375706+00:00",
-    "articlesAnalyzed": 322,
-    "matchedMentions": 149,
-    "uniquePersonalities": 50,
+    "generatedAt": "2026-12-20T05:50:46.900480+00:00",
+    "nextRefresh": "2026-12-20T05:50:46.900480+00:00",
+    "articlesAnalyzed": 323,
+    "matchedMentions": 148,
+    "uniquePersonalities": 49,
     "dataSource": "live-rss"
   },
   "india": {
-    "positive": 46,
-    "negative": 36,
+    "positive": 44,
+    "negative": 38,
     "neutral": 18,
     "wordCloud": [
       {
         "word": "bjp",
-        "count": 21,
+        "count": 13,
         "sentiment": "neutral"
       },
       {
         "word": "kohli",
-        "count": 19,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "rahul",
-        "count": 18,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "gandhi",
         "count": 13,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "india",
-        "count": 13,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "lanka",
-        "count": 12,
         "sentiment": "neutral"
       },
       {
         "word": "gill",
-        "count": 12,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "sri",
         "count": 11,
         "sentiment": "neutral"
       },
       {
-        "word": "series",
-        "count": 11,
+        "word": "rahul",
+        "count": 10,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "gandhi",
+        "count": 8,
         "sentiment": "neutral"
       },
       {
         "word": "modi",
-        "count": 11,
+        "count": 8,
         "sentiment": "neutral"
       },
       {
@@ -224,28 +204,8 @@
         "sentiment": "neutral"
       },
       {
-        "word": "odi",
+        "word": "against",
         "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "congress",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "sharma",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "seek",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "sanjay",
-        "count": 6,
         "sentiment": "neutral"
       },
       {
@@ -254,76 +214,116 @@
         "sentiment": "neutral"
       },
       {
-        "word": "against",
+        "word": "congress",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "rohit",
+        "word": "fir",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "sonia",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "opposition",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "ease",
+        "word": "remarks",
         "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "odi",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "hit",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "tribals",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "virat",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "shubman",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "creates",
+        "count": 4,
         "sentiment": "positive"
       },
       {
-        "word": "polls",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "chase",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "captain",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "massive",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "kharge",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "debate",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "pawar",
+        "word": "india",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "hospitalised",
+        "word": "tamil",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "nagpur",
+        "word": "nadu",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "protest",
+        "word": "woman",
         "count": 4,
-        "sentiment": "negative"
+        "sentiment": "neutral"
+      },
+      {
+        "word": "home",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "seek",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "families",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "kolathur",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "ahead",
+        "count": 3,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "session",
+        "count": 3,
+        "sentiment": "neutral"
       }
     ],
     "totalPersonalities": 295,
-    "generatedAt": "2026-12-20T00:22:50.698663+00:00",
-    "nextRefresh": "2026-12-20T00:22:50.698663+00:00",
+    "generatedAt": "2026-12-20T05:50:58.645777+00:00",
+    "nextRefresh": "2026-12-20T05:50:58.645777+00:00",
     "articlesAnalyzed": 407,
-    "matchedMentions": 94,
+    "matchedMentions": 77,
     "uniquePersonalities": 35,
     "dataSource": "live-rss"
   }
