@@ -1,17 +1,32 @@
 {
   "us": {
     "positive": 52,
-    "negative": 44,
-    "neutral": 4,
+    "negative": 45,
+    "neutral": 3,
     "wordCloud": [
       {
         "word": "trump",
-        "count": 54,
+        "count": 63,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "house",
+        "count": 14,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "accounts",
+        "count": 12,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "spacex",
+        "count": 12,
         "sentiment": "neutral"
       },
       {
         "word": "bill",
-        "count": 13,
+        "count": 12,
         "sentiment": "neutral"
       },
       {
@@ -20,33 +35,33 @@
         "sentiment": "neutral"
       },
       {
+        "word": "musk",
+        "count": 10,
+        "sentiment": "neutral"
+      },
+      {
         "word": "senate",
         "count": 10,
         "sentiment": "neutral"
       },
       {
-        "word": "house",
+        "word": "administration",
         "count": 10,
         "sentiment": "neutral"
       },
       {
-        "word": "spacex",
+        "word": "johnson",
         "count": 10,
         "sentiment": "neutral"
       },
       {
-        "word": "accounts",
-        "count": 10,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "files",
-        "count": 8,
-        "sentiment": "neutral"
+        "word": "shares",
+        "count": 9,
+        "sentiment": "positive"
       },
       {
         "word": "nvidia",
-        "count": 8,
+        "count": 9,
         "sentiment": "neutral"
       },
       {
@@ -55,12 +70,22 @@
         "sentiment": "negative"
       },
       {
-        "word": "musk",
+        "word": "speaker",
         "count": 8,
         "sentiment": "neutral"
       },
       {
-        "word": "epstein",
+        "word": "files",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "congress",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "amid",
         "count": 7,
         "sentiment": "neutral"
       },
@@ -70,8 +95,13 @@
         "sentiment": "neutral"
       },
       {
-        "word": "administration",
-        "count": 7,
+        "word": "record",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "epstein",
+        "count": 6,
         "sentiment": "neutral"
       },
       {
@@ -85,29 +115,19 @@
         "sentiment": "neutral"
       },
       {
-        "word": "power",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
         "word": "israel",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "cuba",
+        "word": "chip",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "amid",
+        "word": "gop",
         "count": 6,
         "sentiment": "neutral"
-      },
-      {
-        "word": "shares",
-        "count": 6,
-        "sentiment": "positive"
       },
       {
         "word": "gift",
@@ -115,101 +135,86 @@
         "sentiment": "positive"
       },
       {
-        "word": "dies",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
         "word": "america",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "against",
+        "word": "power",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "chip",
+        "word": "elon",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "netanyahu",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "children",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "admin",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "military",
+        "word": "president",
         "count": 5,
         "sentiment": "neutral"
       }
     ],
     "totalPersonalities": 384,
-    "generatedAt": "2026-12-21T23:24:29.476869+00:00",
-    "nextRefresh": "2026-12-21T23:24:29.476869+00:00",
-    "articlesAnalyzed": 340,
-    "matchedMentions": 152,
-    "uniquePersonalities": 48,
+    "generatedAt": "2026-12-22T05:15:22.424984+00:00",
+    "nextRefresh": "2026-12-22T05:15:22.424984+00:00",
+    "articlesAnalyzed": 334,
+    "matchedMentions": 159,
+    "uniquePersonalities": 50,
     "dataSource": "live-rss"
   },
   "india": {
     "positive": 51,
-    "negative": 32,
-    "neutral": 17,
+    "negative": 36,
+    "neutral": 13,
     "wordCloud": [
       {
-        "word": "modi",
-        "count": 13,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "treats",
-        "count": 11,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "differently",
-        "count": 11,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "jaishankar",
-        "count": 11,
-        "sentiment": "neutral"
-      },
-      {
         "word": "parliament",
-        "count": 9,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "highlights",
-        "count": 9,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "winter",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "session",
-        "count": 8,
+        "count": 20,
         "sentiment": "neutral"
       },
       {
         "word": "trade",
+        "count": 16,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "modi",
+        "count": 12,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "winter",
+        "count": 11,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "session",
+        "count": 11,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "rahul",
+        "count": 9,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "deals",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "gandhi",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "india",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "questions",
         "count": 8,
         "sentiment": "neutral"
       },
@@ -219,112 +224,107 @@
         "sentiment": "neutral"
       },
       {
+        "word": "updates",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "chief",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "treats",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "differently",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
         "word": "kohli",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "vijay",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "writes",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "mekedatu",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "india",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "kharge",
+        "word": "visit",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "woman",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "environmental",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "clearance",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "dam",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "eam",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "kamra",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "face",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "consequences",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
         "word": "makes",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "gill",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "foreign",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "irresponsible",
-        "count": 4,
-        "sentiment": "negative"
-      },
-      {
-        "word": "remark",
+        "word": "visits",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "shinde",
+        "word": "agenda",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "shiv",
+        "word": "vijay",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "sena",
+        "word": "highlights",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "jaishankar",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "adani",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "mine",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "likely",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "soon",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "kharge",
         "count": 4,
         "sentiment": "neutral"
       }
     ],
     "totalPersonalities": 295,
-    "generatedAt": "2026-12-21T23:24:38.517643+00:00",
-    "nextRefresh": "2026-12-21T23:24:38.517643+00:00",
-    "articlesAnalyzed": 407,
-    "matchedMentions": 78,
-    "uniquePersonalities": 47,
+    "generatedAt": "2026-12-22T05:15:46.003019+00:00",
+    "nextRefresh": "2026-12-22T05:15:46.003019+00:00",
+    "articlesAnalyzed": 421,
+    "matchedMentions": 85,
+    "uniquePersonalities": 48,
     "dataSource": "live-rss"
   }
 }
