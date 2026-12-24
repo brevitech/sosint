@@ -1,7 +1,7 @@
 {
   "us": {
-    "positive": 43,
-    "negative": 50,
+    "positive": 44,
+    "negative": 49,
     "neutral": 7,
     "wordCloud": [
       {
@@ -11,7 +11,17 @@
       },
       {
         "word": "administration",
-        "count": 18,
+        "count": 20,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "somali",
+        "count": 16,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "refugees",
+        "count": 16,
         "sentiment": "neutral"
       },
       {
@@ -20,17 +30,17 @@
         "sentiment": "neutral"
       },
       {
-        "word": "somali",
-        "count": 14,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "refugees",
-        "count": 14,
+        "word": "trade",
+        "count": 13,
         "sentiment": "neutral"
       },
       {
         "word": "plan",
+        "count": 12,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "spacex",
         "count": 12,
         "sentiment": "neutral"
       },
@@ -40,27 +50,37 @@
         "sentiment": "neutral"
       },
       {
-        "word": "spacex",
-        "count": 11,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "trade",
-        "count": 11,
-        "sentiment": "neutral"
-      },
-      {
         "word": "judge",
-        "count": 11,
+        "count": 12,
         "sentiment": "neutral"
       },
       {
         "word": "starlink",
-        "count": 10,
+        "count": 11,
         "sentiment": "neutral"
       },
       {
         "word": "bill",
+        "count": 11,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "king",
+        "count": 10,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "china",
+        "count": 10,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "extend",
+        "count": 10,
+        "sentiment": "positive"
+      },
+      {
+        "word": "truce",
         "count": 10,
         "sentiment": "neutral"
       },
@@ -70,7 +90,7 @@
         "sentiment": "neutral"
       },
       {
-        "word": "eisenkot",
+        "word": "months",
         "count": 9,
         "sentiment": "neutral"
       },
@@ -80,33 +100,13 @@
         "sentiment": "neutral"
       },
       {
-        "word": "house",
-        "count": 9,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "truce",
+        "word": "eisenkot",
         "count": 8,
         "sentiment": "neutral"
       },
       {
-        "word": "months",
+        "word": "drone",
         "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "china",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "extend",
-        "count": 8,
-        "sentiment": "positive"
-      },
-      {
-        "word": "king",
-        "count": 7,
         "sentiment": "neutral"
       },
       {
@@ -115,7 +115,22 @@
         "sentiment": "neutral"
       },
       {
-        "word": "drone",
+        "word": "six",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "house",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "farm",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "slowed",
         "count": 7,
         "sentiment": "neutral"
       },
@@ -135,196 +150,181 @@
         "sentiment": "neutral"
       },
       {
-        "word": "red",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "cross",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "iran",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
         "word": "meeting",
         "count": 6,
         "sentiment": "neutral"
       }
     ],
     "totalPersonalities": 384,
-    "generatedAt": "2026-12-24T01:04:47.267192+00:00",
-    "nextRefresh": "2026-12-24T01:04:47.267192+00:00",
-    "articlesAnalyzed": 325,
+    "generatedAt": "2026-12-24T08:11:20.831630+00:00",
+    "nextRefresh": "2026-12-24T08:11:20.831630+00:00",
+    "articlesAnalyzed": 326,
     "matchedMentions": 160,
     "uniquePersonalities": 40,
     "dataSource": "live-rss"
   },
   "india": {
     "positive": 35,
-    "negative": 38,
-    "neutral": 27,
+    "negative": 36,
+    "neutral": 29,
     "wordCloud": [
       {
+        "word": "rahul",
+        "count": 22,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "gandhi",
+        "count": 21,
+        "sentiment": "neutral"
+      },
+      {
         "word": "modi",
+        "count": 18,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "yadav",
+        "count": 12,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "nda",
+        "count": 10,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "khan",
+        "count": 10,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "remark",
+        "count": 9,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "objection",
+        "count": 9,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "gaddar",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "care",
+        "count": 8,
+        "sentiment": "positive"
+      },
+      {
+        "word": "government",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "shah",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "traitor",
         "count": 7,
         "sentiment": "neutral"
       },
       {
-        "word": "punjab",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "against",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "mann",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "crore",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "vijay",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "criminal",
-        "count": 4,
-        "sentiment": "negative"
-      },
-      {
-        "word": "odi",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "rankings",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "hamstring",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "injury",
-        "count": 4,
-        "sentiment": "negative"
-      },
-      {
-        "word": "sidelines",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "shardul",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "thakur",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "hazare",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "trophy",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "gill",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "drug",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "aap",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "adani",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "drink",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "parliament",
-        "count": 3,
+        "word": "akhilesh",
+        "count": 7,
         "sentiment": "neutral"
       },
       {
         "word": "congress",
-        "count": 3,
+        "count": 7,
         "sentiment": "neutral"
       },
       {
-        "word": "action",
-        "count": 3,
+        "word": "slams",
+        "count": 7,
         "sentiment": "neutral"
       },
       {
-        "word": "athletes",
-        "count": 3,
+        "word": "hazare",
+        "count": 7,
         "sentiment": "neutral"
       },
       {
-        "word": "anti-doping",
-        "count": 3,
+        "word": "trophy",
+        "count": 7,
         "sentiment": "neutral"
       },
       {
-        "word": "bill",
-        "count": 3,
+        "word": "quota",
+        "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "passed",
-        "count": 3,
+        "word": "law",
+        "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "sabha",
-        "count": 3,
+        "word": "trade",
+        "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "mohammed",
-        "count": 3,
+        "word": "rukh",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "allies",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "bjp",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "women",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "hits",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "india",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "vijay",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "highway",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "style",
+        "count": 4,
         "sentiment": "neutral"
       }
     ],
     "totalPersonalities": 295,
-    "generatedAt": "2026-12-24T01:04:58.964134+00:00",
-    "nextRefresh": "2026-12-24T01:04:58.964134+00:00",
-    "articlesAnalyzed": 407,
-    "matchedMentions": 68,
-    "uniquePersonalities": 39,
+    "generatedAt": "2026-12-24T08:11:43.398347+00:00",
+    "nextRefresh": "2026-12-24T08:11:43.398347+00:00",
+    "articlesAnalyzed": 469,
+    "matchedMentions": 109,
+    "uniquePersonalities": 49,
     "dataSource": "live-rss"
   }
 }
