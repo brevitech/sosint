@@ -1,17 +1,12 @@
 {
   "us": {
-    "positive": 35,
-    "negative": 60,
+    "positive": 37,
+    "negative": 58,
     "neutral": 5,
     "wordCloud": [
       {
         "word": "trump",
-        "count": 27,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "christmas",
-        "count": 10,
+        "count": 28,
         "sentiment": "neutral"
       },
       {
@@ -20,9 +15,19 @@
         "sentiment": "neutral"
       },
       {
-        "word": "ukraine",
-        "count": 6,
+        "word": "christmas",
+        "count": 8,
         "sentiment": "neutral"
+      },
+      {
+        "word": "israeli",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "warns",
+        "count": 6,
+        "sentiment": "negative"
       },
       {
         "word": "right",
@@ -40,19 +45,9 @@
         "sentiment": "negative"
       },
       {
-        "word": "king",
+        "word": "against",
         "count": 5,
         "sentiment": "neutral"
-      },
-      {
-        "word": "ahead",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "warns",
-        "count": 5,
-        "sentiment": "negative"
       },
       {
         "word": "house",
@@ -65,7 +60,7 @@
         "sentiment": "neutral"
       },
       {
-        "word": "against",
+        "word": "latest",
         "count": 5,
         "sentiment": "neutral"
       },
@@ -85,9 +80,19 @@
         "sentiment": "neutral"
       },
       {
-        "word": "north",
+        "word": "king",
         "count": 4,
         "sentiment": "neutral"
+      },
+      {
+        "word": "votes",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "violent",
+        "count": 4,
+        "sentiment": "negative"
       },
       {
         "word": "man",
@@ -95,7 +100,7 @@
         "sentiment": "neutral"
       },
       {
-        "word": "china",
+        "word": "law",
         "count": 4,
         "sentiment": "neutral"
       },
@@ -105,12 +110,7 @@
         "sentiment": "neutral"
       },
       {
-        "word": "israel",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "russia",
+        "word": "ukraine",
         "count": 4,
         "sentiment": "neutral"
       },
@@ -150,181 +150,181 @@
         "sentiment": "neutral"
       },
       {
-        "word": "wins",
+        "word": "control",
         "count": 4,
-        "sentiment": "positive"
+        "sentiment": "neutral"
       }
     ],
     "totalPersonalities": 384,
-    "generatedAt": "2026-12-27T03:57:19.024914+00:00",
-    "nextRefresh": "2026-12-27T03:57:19.024914+00:00",
+    "generatedAt": "2026-12-27T10:57:56.160298+00:00",
+    "nextRefresh": "2026-12-27T10:57:56.160298+00:00",
     "articlesAnalyzed": 317,
-    "matchedMentions": 129,
-    "uniquePersonalities": 42,
+    "matchedMentions": 124,
+    "uniquePersonalities": 41,
     "dataSource": "live-rss"
   },
   "india": {
-    "positive": 49,
-    "negative": 34,
-    "neutral": 17,
+    "positive": 36,
+    "negative": 40,
+    "neutral": 24,
     "wordCloud": [
       {
-        "word": "scene",
-        "count": 10,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "rukh",
-        "count": 10,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "khan",
-        "count": 10,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "shah",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "king",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "durga",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "puja",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "vijayawada",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "punjab",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "bjp",
-        "count": 4,
+        "word": "modi",
+        "count": 19,
         "sentiment": "neutral"
       },
       {
         "word": "india",
+        "count": 17,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "mann",
+        "count": 15,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "baat",
+        "count": 14,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "kohli",
+        "count": 10,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "fans",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "car",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "alleges",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "bjp",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "political",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "winners",
+        "count": 7,
+        "sentiment": "positive"
+      },
+      {
+        "word": "losers",
+        "count": 7,
+        "sentiment": "negative"
+      },
+      {
+        "word": "forget",
+        "count": 7,
+        "sentiment": "negative"
+      },
+      {
+        "word": "cockroaches",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "khan",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "trip",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "achievements",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "govt",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "mohammed",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "vaishnaw",
+        "word": "shami",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "removed",
+        "word": "rld",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "sequence",
+        "word": "chaudhary",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "caused",
+        "word": "achieved",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "concern",
+        "word": "great",
+        "count": 4,
+        "sentiment": "positive"
+      },
+      {
+        "word": "deal",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "global",
+        "word": "rahul",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "chief",
+        "word": "protesters",
+        "count": 4,
+        "sentiment": "negative"
+      },
+      {
+        "word": "full",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "target",
+        "word": "windows",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "chandigarh",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "capital",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "state",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "vandalism",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "bengal",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "cinema",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "halls",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "crore",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "edition",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "meeting",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "cbi",
-        "count": 3,
-        "sentiment": "neutral"
+        "word": "growth",
+        "count": 4,
+        "sentiment": "positive"
       }
     ],
     "totalPersonalities": 295,
-    "generatedAt": "2026-12-27T03:57:28.639940+00:00",
-    "nextRefresh": "2026-12-27T03:57:28.639940+00:00",
-    "articlesAnalyzed": 421,
-    "matchedMentions": 67,
-    "uniquePersonalities": 50,
+    "generatedAt": "2026-12-27T10:58:04.904255+00:00",
+    "nextRefresh": "2026-12-27T10:58:04.904255+00:00",
+    "articlesAnalyzed": 423,
+    "matchedMentions": 95,
+    "uniquePersonalities": 43,
     "dataSource": "live-rss"
   }
 }
