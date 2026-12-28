@@ -1,17 +1,37 @@
 {
   "us": {
-    "positive": 43,
-    "negative": 52,
-    "neutral": 5,
+    "positive": 37,
+    "negative": 60,
+    "neutral": 3,
     "wordCloud": [
       {
         "word": "trump",
-        "count": 32,
+        "count": 43,
         "sentiment": "neutral"
       },
       {
         "word": "cuba",
-        "count": 15,
+        "count": 20,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "military",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "lawmakers",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "warns",
+        "count": 7,
+        "sentiment": "negative"
+      },
+      {
+        "word": "bill",
+        "count": 7,
         "sentiment": "neutral"
       },
       {
@@ -35,12 +55,32 @@
         "sentiment": "neutral"
       },
       {
-        "word": "military",
+        "word": "control",
         "count": 6,
         "sentiment": "neutral"
       },
       {
+        "word": "become",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "king",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "attack",
+        "count": 5,
+        "sentiment": "negative"
+      },
+      {
         "word": "government",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "chip",
         "count": 5,
         "sentiment": "neutral"
       },
@@ -50,19 +90,19 @@
         "sentiment": "neutral"
       },
       {
+        "word": "congress",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
         "word": "somali",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "control",
+        "word": "party",
         "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "republican",
-        "count": 5,
-        "sentiment": "neutral"
+        "sentiment": "positive"
       },
       {
         "word": "democrats",
@@ -70,9 +110,9 @@
         "sentiment": "neutral"
       },
       {
-        "word": "king",
-        "count": 4,
-        "sentiment": "neutral"
+        "word": "threats",
+        "count": 5,
+        "sentiment": "negative"
       },
       {
         "word": "votes",
@@ -85,102 +125,67 @@
         "sentiment": "negative"
       },
       {
-        "word": "warns",
-        "count": 4,
-        "sentiment": "negative"
-      },
-      {
-        "word": "police",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
         "word": "tensions",
         "count": 4,
         "sentiment": "negative"
       },
       {
-        "word": "congress",
+        "word": "sign",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "campaigning",
+        "word": "ban",
+        "count": 4,
+        "sentiment": "negative"
+      },
+      {
+        "word": "amid",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "party",
-        "count": 4,
-        "sentiment": "positive"
-      },
-      {
-        "word": "become",
+        "word": "cuban",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "harder",
+        "word": "war",
         "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "minnesota",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "man",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "year-old",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "jennings",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "gop",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "restore",
-        "count": 3,
-        "sentiment": "positive"
+        "sentiment": "negative"
       }
     ],
     "totalPersonalities": 384,
-    "generatedAt": "2026-12-27T21:49:22.761818+00:00",
-    "nextRefresh": "2026-12-27T21:49:22.761818+00:00",
-    "articlesAnalyzed": 313,
-    "matchedMentions": 121,
-    "uniquePersonalities": 42,
+    "generatedAt": "2026-12-28T01:54:44.384868+00:00",
+    "nextRefresh": "2026-12-28T01:54:44.384868+00:00",
+    "articlesAnalyzed": 322,
+    "matchedMentions": 134,
+    "uniquePersonalities": 44,
     "dataSource": "live-rss"
   },
   "india": {
-    "positive": 41,
-    "negative": 35,
-    "neutral": 24,
+    "positive": 46,
+    "negative": 34,
+    "neutral": 20,
     "wordCloud": [
       {
         "word": "modi",
-        "count": 12,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "rahul",
-        "count": 9,
+        "count": 13,
         "sentiment": "neutral"
       },
       {
         "word": "political",
+        "count": 9,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "rahul",
         "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "calls",
+        "count": 7,
         "sentiment": "neutral"
       },
       {
@@ -209,21 +214,6 @@
         "sentiment": "neutral"
       },
       {
-        "word": "calls",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "chief",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "hazare",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
         "word": "kohli",
         "count": 6,
         "sentiment": "neutral"
@@ -234,27 +224,47 @@
         "sentiment": "neutral"
       },
       {
+        "word": "chief",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
         "word": "gandhi",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "pragg",
+        "word": "mann",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "won",
+        "word": "target",
         "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "growth",
+        "count": 4,
         "sentiment": "positive"
       },
       {
-        "word": "mann",
+        "word": "baat",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "global",
         "count": 4,
         "sentiment": "neutral"
       },
       {
         "word": "sixes",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "hazare",
         "count": 4,
         "sentiment": "neutral"
       },
@@ -284,47 +294,37 @@
         "sentiment": "neutral"
       },
       {
-        "word": "states",
+        "word": "death",
+        "count": 3,
+        "sentiment": "negative"
+      },
+      {
+        "word": "crore",
         "count": 3,
         "sentiment": "neutral"
       },
       {
-        "word": "tap",
+        "word": "fix",
         "count": 3,
         "sentiment": "neutral"
       },
       {
-        "word": "opportunities",
-        "count": 3,
-        "sentiment": "positive"
-      },
-      {
-        "word": "carlsen",
+        "word": "place",
         "count": 3,
         "sentiment": "neutral"
       },
       {
-        "word": "vijay",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "yojana",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "kabini",
+        "word": "lucknow",
         "count": 3,
         "sentiment": "neutral"
       }
     ],
     "totalPersonalities": 295,
-    "generatedAt": "2026-12-27T21:49:29.902557+00:00",
-    "nextRefresh": "2026-12-27T21:49:29.902557+00:00",
-    "articlesAnalyzed": 458,
-    "matchedMentions": 78,
-    "uniquePersonalities": 35,
+    "generatedAt": "2026-12-28T01:54:54.991617+00:00",
+    "nextRefresh": "2026-12-28T01:54:54.991617+00:00",
+    "articlesAnalyzed": 422,
+    "matchedMentions": 70,
+    "uniquePersonalities": 34,
     "dataSource": "live-rss"
   }
 }
