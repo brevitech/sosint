@@ -1,37 +1,62 @@
 {
   "us": {
-    "positive": 35,
-    "negative": 59,
+    "positive": 25,
+    "negative": 69,
     "neutral": 6,
     "wordCloud": [
       {
         "word": "trump",
-        "count": 55,
+        "count": 86,
         "sentiment": "neutral"
       },
       {
         "word": "cuba",
-        "count": 27,
+        "count": 78,
         "sentiment": "neutral"
       },
       {
-        "word": "against",
-        "count": 11,
-        "sentiment": "neutral"
+        "word": "strikes",
+        "count": 22,
+        "sentiment": "negative"
       },
       {
         "word": "strike",
+        "count": 22,
+        "sentiment": "negative"
+      },
+      {
+        "word": "attack",
+        "count": 14,
+        "sentiment": "negative"
+      },
+      {
+        "word": "bill",
+        "count": 10,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "threat",
         "count": 10,
         "sentiment": "negative"
       },
       {
-        "word": "launched",
-        "count": 8,
-        "sentiment": "positive"
+        "word": "military",
+        "count": 10,
+        "sentiment": "neutral"
       },
       {
-        "word": "bill",
-        "count": 8,
+        "word": "calls",
+        "count": 9,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "cuban",
+        "count": 9,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "without",
+        "count": 9,
         "sentiment": "neutral"
       },
       {
@@ -40,42 +65,42 @@
         "sentiment": "neutral"
       },
       {
-        "word": "military",
+        "word": "democrats",
         "count": 8,
         "sentiment": "neutral"
       },
       {
-        "word": "precision",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "become",
+        "word": "posed",
         "count": 7,
         "sentiment": "neutral"
       },
       {
         "word": "control",
-        "count": 6,
+        "count": 7,
         "sentiment": "neutral"
       },
       {
         "word": "warns",
-        "count": 6,
+        "count": 7,
         "sentiment": "negative"
       },
       {
-        "word": "king",
+        "word": "congress",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "president",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "power",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "lawmakers",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "attack",
+        "word": "war",
         "count": 5,
         "sentiment": "negative"
       },
@@ -85,27 +110,32 @@
         "sentiment": "neutral"
       },
       {
-        "word": "right",
+        "word": "drones",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "house",
+        "word": "direct",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "congress",
+        "word": "amid",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "political",
+        "word": "americans",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "president",
+        "word": "island",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "export",
         "count": 5,
         "sentiment": "neutral"
       },
@@ -115,216 +145,186 @@
         "sentiment": "neutral"
       },
       {
-        "word": "party",
-        "count": 5,
-        "sentiment": "positive"
-      },
-      {
-        "word": "votes",
+        "word": "transfers",
         "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "government",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "somali",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "cuban",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "believed",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "campaigning",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "republican",
+        "word": "exports",
         "count": 4,
         "sentiment": "neutral"
       }
     ],
     "totalPersonalities": 384,
-    "generatedAt": "2026-12-28T09:14:22.010246+00:00",
-    "nextRefresh": "2026-12-28T09:14:22.010246+00:00",
-    "articlesAnalyzed": 323,
-    "matchedMentions": 141,
-    "uniquePersonalities": 44,
+    "generatedAt": "2026-12-28T20:33:48.028627+00:00",
+    "nextRefresh": "2026-12-28T20:33:48.028627+00:00",
+    "articlesAnalyzed": 327,
+    "matchedMentions": 166,
+    "uniquePersonalities": 39,
     "dataSource": "live-rss"
   },
   "india": {
-    "positive": 55,
-    "negative": 31,
-    "neutral": 14,
+    "positive": 41,
+    "negative": 22,
+    "neutral": 37,
     "wordCloud": [
       {
-        "word": "modi",
-        "count": 10,
-        "sentiment": "neutral"
-      },
-      {
         "word": "gandhi",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "tamil",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "nadu",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "kohli",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "india",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "congress",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "calls",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "global",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "target",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "sixes",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "hazare",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "trophy",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "list",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "bjp",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "bajaj",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "train",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "seats",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "sooryavanshi",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "scripts",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "history",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "leaves",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "dhoni",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "pant",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "gill",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "sehwag",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "behind",
-        "count": 3,
+        "count": 17,
         "sentiment": "neutral"
       },
       {
         "word": "rahul",
-        "count": 3,
+        "count": 16,
         "sentiment": "neutral"
       },
       {
-        "word": "emkay",
-        "count": 3,
+        "word": "modi",
+        "count": 12,
         "sentiment": "neutral"
       },
       {
-        "word": "financial",
-        "count": 3,
+        "word": "lok",
+        "count": 10,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "sabha",
+        "count": 10,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "tribal",
+        "count": 10,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "vanvasi",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "rijiju",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "tata",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "seat",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "rights",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "all-party",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "mps",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "bjp",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "amid",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "congress",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "tamil",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "nadu",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "mekedatu",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "parliament",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "winter",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "session",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "delegation",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "accuses",
+        "count": 5,
+        "sentiment": "negative"
+      },
+      {
+        "word": "adivasi",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "claims",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "lakh",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "faces",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "yadav",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "quip",
+        "count": 4,
         "sentiment": "neutral"
       }
     ],
     "totalPersonalities": 295,
-    "generatedAt": "2026-12-28T09:14:37.135171+00:00",
-    "nextRefresh": "2026-12-28T09:14:37.135171+00:00",
-    "articlesAnalyzed": 420,
-    "matchedMentions": 58,
-    "uniquePersonalities": 38,
+    "generatedAt": "2026-12-28T20:33:59.554098+00:00",
+    "nextRefresh": "2026-12-28T20:33:59.554098+00:00",
+    "articlesAnalyzed": 408,
+    "matchedMentions": 85,
+    "uniquePersonalities": 39,
     "dataSource": "live-rss"
   }
 }
