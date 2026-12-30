@@ -1,27 +1,27 @@
 {
   "us": {
-    "positive": 31,
-    "negative": 60,
-    "neutral": 9,
+    "positive": 34,
+    "negative": 55,
+    "neutral": 11,
     "wordCloud": [
       {
         "word": "trump",
-        "count": 77,
+        "count": 86,
         "sentiment": "neutral"
       },
       {
         "word": "cuba",
-        "count": 75,
+        "count": 72,
         "sentiment": "neutral"
       },
       {
         "word": "strikes",
-        "count": 43,
+        "count": 44,
         "sentiment": "negative"
       },
       {
         "word": "house",
-        "count": 18,
+        "count": 17,
         "sentiment": "neutral"
       },
       {
@@ -40,14 +40,29 @@
         "sentiment": "neutral"
       },
       {
-        "word": "attack",
-        "count": 13,
-        "sentiment": "negative"
-      },
-      {
         "word": "musk",
         "count": 13,
         "sentiment": "neutral"
+      },
+      {
+        "word": "rubio",
+        "count": 11,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "president",
+        "count": 10,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "talks",
+        "count": 10,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "attack",
+        "count": 10,
+        "sentiment": "negative"
       },
       {
         "word": "zuckerberg",
@@ -60,7 +75,7 @@
         "sentiment": "neutral"
       },
       {
-        "word": "rubio",
+        "word": "leaders",
         "count": 8,
         "sentiment": "neutral"
       },
@@ -80,22 +95,22 @@
         "sentiment": "neutral"
       },
       {
+        "word": "china",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
         "word": "white",
         "count": 7,
         "sentiment": "neutral"
       },
       {
-        "word": "race",
-        "count": 6,
+        "word": "cuban",
+        "count": 7,
         "sentiment": "neutral"
       },
       {
-        "word": "war",
-        "count": 6,
-        "sentiment": "negative"
-      },
-      {
-        "word": "president",
+        "word": "race",
         "count": 6,
         "sentiment": "neutral"
       },
@@ -110,12 +125,7 @@
         "sentiment": "neutral"
       },
       {
-        "word": "iran",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "hegseth",
+        "word": "experts",
         "count": 6,
         "sentiment": "neutral"
       },
@@ -143,187 +153,177 @@
         "word": "street",
         "count": 6,
         "sentiment": "neutral"
-      },
-      {
-        "word": "judge",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "amodei",
-        "count": 6,
-        "sentiment": "neutral"
       }
     ],
     "totalPersonalities": 384,
-    "generatedAt": "2026-12-30T01:07:40.300825+00:00",
-    "nextRefresh": "2026-12-30T01:07:40.300825+00:00",
-    "articlesAnalyzed": 325,
-    "matchedMentions": 183,
-    "uniquePersonalities": 48,
+    "generatedAt": "2026-12-30T08:55:33.357447+00:00",
+    "nextRefresh": "2026-12-30T08:55:33.357447+00:00",
+    "articlesAnalyzed": 328,
+    "matchedMentions": 186,
+    "uniquePersonalities": 50,
     "dataSource": "live-rss"
   },
   "india": {
     "positive": 47,
-    "negative": 23,
-    "neutral": 30,
+    "negative": 26,
+    "neutral": 27,
     "wordCloud": [
       {
-        "word": "kharge",
+        "word": "yadav",
+        "count": 9,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "gandhi",
         "count": 8,
         "sentiment": "neutral"
       },
       {
-        "word": "shah",
-        "count": 6,
+        "word": "modi",
+        "count": 8,
         "sentiment": "neutral"
       },
       {
-        "word": "bill",
-        "count": 5,
+        "word": "debate",
+        "count": 7,
         "sentiment": "neutral"
       },
       {
-        "word": "congress",
-        "count": 5,
+        "word": "priyanka",
+        "count": 7,
         "sentiment": "neutral"
       },
       {
-        "word": "woman",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "carlsen",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "yadav",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "hazare",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "trophy",
-        "count": 4,
+        "word": "akhilesh",
+        "count": 7,
         "sentiment": "neutral"
       },
       {
         "word": "sabha",
-        "count": 3,
+        "count": 7,
         "sentiment": "neutral"
       },
       {
-        "word": "passes",
-        "count": 3,
+        "word": "lies",
+        "count": 6,
+        "sentiment": "negative"
+      },
+      {
+        "word": "parliament",
+        "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "indian",
-        "count": 3,
+        "word": "tribal",
+        "count": 6,
         "sentiment": "neutral"
+      },
+      {
+        "word": "tea",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "rahul",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "lok",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "exposed",
+        "count": 5,
+        "sentiment": "negative"
       },
       {
         "word": "slams",
-        "count": 3,
+        "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "community",
-        "count": 3,
+        "word": "remark",
+        "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "winter",
-        "count": 3,
+        "word": "joins",
+        "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "session",
-        "count": 3,
+        "word": "india",
+        "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "durga",
-        "count": 3,
+        "word": "sule",
+        "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "puja",
-        "count": 3,
+        "word": "seat",
+        "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "sequence",
-        "count": 3,
+        "word": "deadlock",
+        "count": 4,
+        "sentiment": "negative"
+      },
+      {
+        "word": "kharge",
+        "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "row",
-        "count": 3,
+        "word": "hinduism",
+        "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "burqa-clad",
-        "count": 3,
+        "word": "bjp",
+        "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "triggering",
-        "count": 3,
+        "word": "birla",
+        "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "blast",
-        "count": 3,
+        "word": "welfare",
+        "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "scene",
-        "count": 3,
+        "word": "pawar",
+        "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "rukh",
-        "count": 3,
+        "word": "speaker",
+        "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "khan",
-        "count": 3,
+        "word": "customary",
+        "count": 4,
         "sentiment": "neutral"
       },
       {
-        "word": "bihar",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "alliance",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "track",
-        "count": 3,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "blitz",
-        "count": 3,
+        "word": "rijiju",
+        "count": 4,
         "sentiment": "neutral"
       }
     ],
     "totalPersonalities": 295,
-    "generatedAt": "2026-12-30T01:07:51.376444+00:00",
-    "nextRefresh": "2026-12-30T01:07:51.376444+00:00",
-    "articlesAnalyzed": 408,
-    "matchedMentions": 57,
+    "generatedAt": "2026-12-30T08:55:54.866353+00:00",
+    "nextRefresh": "2026-12-30T08:55:54.866353+00:00",
+    "articlesAnalyzed": 421,
+    "matchedMentions": 77,
     "uniquePersonalities": 34,
     "dataSource": "live-rss"
   }
