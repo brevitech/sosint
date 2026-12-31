@@ -1,83 +1,83 @@
 {
   "us": {
-    "positive": 30,
-    "negative": 62,
-    "neutral": 8,
+    "positive": 34,
+    "negative": 60,
+    "neutral": 6,
     "wordCloud": [
       {
         "word": "trump",
-        "count": 69,
+        "count": 77,
         "sentiment": "neutral"
       },
       {
         "word": "cuba",
-        "count": 49,
+        "count": 41,
         "sentiment": "neutral"
       },
       {
         "word": "strikes",
-        "count": 24,
+        "count": 29,
         "sentiment": "negative"
       },
       {
-        "word": "rubio",
-        "count": 18,
+        "word": "vance",
+        "count": 15,
         "sentiment": "neutral"
       },
       {
         "word": "signs",
-        "count": 10,
+        "count": 14,
         "sentiment": "neutral"
       },
       {
-        "word": "president",
-        "count": 9,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "vance",
-        "count": 9,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "attack",
-        "count": 9,
-        "sentiment": "negative"
-      },
-      {
-        "word": "judge",
-        "count": 9,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "election",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "block",
-        "count": 8,
-        "sentiment": "negative"
-      },
-      {
-        "word": "cuban",
-        "count": 8,
+        "word": "rubio",
+        "count": 12,
         "sentiment": "neutral"
       },
       {
         "word": "iran",
-        "count": 7,
+        "count": 11,
         "sentiment": "neutral"
       },
       {
-        "word": "military",
-        "count": 7,
+        "word": "president",
+        "count": 11,
         "sentiment": "neutral"
       },
       {
-        "word": "war",
-        "count": 7,
+        "word": "attack",
+        "count": 10,
         "sentiment": "negative"
+      },
+      {
+        "word": "projects",
+        "count": 9,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "chinese",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "power",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "meeting",
+        "count": 8,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "election",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "judge",
+        "count": 7,
+        "sentiment": "neutral"
       },
       {
         "word": "ban",
@@ -100,27 +100,27 @@
         "sentiment": "neutral"
       },
       {
-        "word": "meeting",
+        "word": "cuban",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "talks",
+        "word": "vows",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "ukraine",
+        "word": "never",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "calls",
+        "word": "planning",
         "count": 6,
         "sentiment": "neutral"
       },
       {
-        "word": "unnamed",
+        "word": "legislation",
         "count": 5,
         "sentiment": "neutral"
       },
@@ -130,17 +130,12 @@
         "sentiment": "neutral"
       },
       {
-        "word": "china",
+        "word": "kneel",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "power",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "key",
+        "word": "empire",
         "count": 5,
         "sentiment": "neutral"
       },
@@ -150,136 +145,61 @@
         "sentiment": "neutral"
       },
       {
-        "word": "projects",
-        "count": 5,
-        "sentiment": "neutral"
-      }
-    ],
-    "totalPersonalities": 384,
-    "generatedAt": "2026-12-31T11:51:59.422146+00:00",
-    "nextRefresh": "2026-12-31T11:51:59.422146+00:00",
-    "articlesAnalyzed": 328,
-    "matchedMentions": 156,
-    "uniquePersonalities": 38,
-    "dataSource": "live-rss"
-  },
-  "india": {
-    "positive": 59,
-    "negative": 26,
-    "neutral": 15,
-    "wordCloud": [
-      {
-        "word": "delimitation",
-        "count": 15,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "avalanche",
-        "count": 14,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "modi",
-        "count": 12,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "commission",
-        "count": 10,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "shah",
-        "count": 10,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "rahul",
-        "count": 9,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "gill",
-        "count": 9,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "questions",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "gurez",
-        "count": 8,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "tamil",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "nadu",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "ashwin",
-        "count": 7,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "ready",
-        "count": 7,
-        "sentiment": "positive"
-      },
-      {
-        "word": "hits",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "sharma",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "panel",
-        "count": 6,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "bjp",
-        "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "feared",
+        "word": "war",
         "count": 5,
         "sentiment": "negative"
       },
       {
-        "word": "massive",
+        "word": "block",
         "count": 5,
+        "sentiment": "negative"
+      }
+    ],
+    "totalPersonalities": 384,
+    "generatedAt": "2026-12-31T19:25:43.439422+00:00",
+    "nextRefresh": "2026-12-31T19:25:43.439422+00:00",
+    "articlesAnalyzed": 330,
+    "matchedMentions": 155,
+    "uniquePersonalities": 38,
+    "dataSource": "live-rss"
+  },
+  "india": {
+    "positive": 45,
+    "negative": 38,
+    "neutral": 17,
+    "wordCloud": [
+      {
+        "word": "avalanche",
+        "count": 19,
         "sentiment": "neutral"
       },
       {
-        "word": "gandhi",
-        "count": 5,
+        "word": "modi",
+        "count": 13,
         "sentiment": "neutral"
       },
       {
-        "word": "satish",
-        "count": 5,
+        "word": "gurez",
+        "count": 12,
         "sentiment": "neutral"
       },
       {
-        "word": "chandra",
-        "count": 5,
+        "word": "abdullah",
+        "count": 7,
         "sentiment": "neutral"
       },
       {
-        "word": "village",
+        "word": "shah",
+        "count": 7,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "speaks",
+        "count": 6,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "jammu",
         "count": 5,
         "sentiment": "neutral"
       },
@@ -289,42 +209,122 @@
         "sentiment": "neutral"
       },
       {
-        "word": "virat",
+        "word": "amid",
         "count": 5,
         "sentiment": "neutral"
       },
       {
-        "word": "abdullah",
+        "word": "bjp",
         "count": 5,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "adani",
-        "count": 4,
-        "sentiment": "neutral"
-      },
-      {
-        "word": "list",
-        "count": 4,
         "sentiment": "neutral"
       },
       {
         "word": "dead",
+        "count": 5,
+        "sentiment": "negative"
+      },
+      {
+        "word": "rescue",
+        "count": 5,
+        "sentiment": "positive"
+      },
+      {
+        "word": "singh",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "india",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "centre",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "rukh",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "khan",
+        "count": 5,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "updates",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "governors",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "crisis",
         "count": 4,
         "sentiment": "negative"
       },
       {
-        "word": "claims",
+        "word": "efforts",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "tamil",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "nadu",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "agarkar",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "gill",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "snowfall",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "delimitation",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "commission",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "lakh",
+        "count": 4,
+        "sentiment": "neutral"
+      },
+      {
+        "word": "chandra",
         "count": 4,
         "sentiment": "neutral"
       }
     ],
     "totalPersonalities": 295,
-    "generatedAt": "2026-12-31T11:52:10.195547+00:00",
-    "nextRefresh": "2026-12-31T11:52:10.195547+00:00",
-    "articlesAnalyzed": 421,
-    "matchedMentions": 86,
-    "uniquePersonalities": 39,
+    "generatedAt": "2026-12-31T19:25:52.699840+00:00",
+    "nextRefresh": "2026-12-31T19:25:52.699840+00:00",
+    "articlesAnalyzed": 407,
+    "matchedMentions": 78,
+    "uniquePersonalities": 37,
     "dataSource": "live-rss"
   }
 }
